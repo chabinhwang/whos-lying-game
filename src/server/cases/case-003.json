@@ -1,0 +1,243 @@
+{
+  "id": "case-003",
+  "difficulty": "hard",
+  "question": {
+    "en": "Who changed a correct answer into a wrong one after it got upvotes? Pick the comment, the proof, and the kind of lie.",
+    "ko": "추천을 받은 뒤 맞는 답을 틀린 답으로 바꾼 사람은 누구일까요? 댓글, 근거, 거짓말 종류를 고르세요.",
+    "ja": "高評価を集めたあと、正しい答えを間違った答えに書き換えたのは誰？コメント、証拠、嘘の種類を選んでください。",
+    "zh": "谁在获得点赞后把正确答案改成了错误答案？请选出评论、证据和说谎类型。"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "08:30",
+    "title": {
+      "en": "Pond festival this year: Saturday or Sunday?",
+      "ko": "올해 연못 축제 토요일임 일요일임?",
+      "ja": "今年の池まつりって土曜？日曜？",
+      "zh": "今年池塘节到底是周六还是周日？"
+    },
+    "body": {
+      "en": "Flyer says Saturday but a friend swears it's Sunday. Which is it? Trying not to show up to an empty lawn lol",
+      "ko": "전단엔 토요일이라는데 친구는 일요일이라고 우김. 뭐가 맞음? 빈 잔디밭 가기 싫음ㅋㅋ",
+      "ja": "チラシは土曜なのに友達は日曜って言い張る。どっち？誰もいない芝生に行くのは嫌w",
+      "zh": "传单写周六，朋友非说是周日。到底哪天？不想去了只看到空草坪哈哈"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "08:40",
+      "editedAt": "09:35",
+      "seedVotes": 27,
+      "edits": [
+        {
+          "id": "e1",
+          "time": "08:40",
+          "before": {
+            "en": "It's Saturday, 10 AM to 4 PM on the east lawn. see y'all there!",
+            "ko": "토요일 오전 10시~오후 4시, 동쪽 잔디밭임. 거기서 봐요!",
+            "ja": "土曜の10時〜16時、東の芝生広場だよ。会場で会おう！",
+            "zh": "周六上午10点到下午4点，在东草坪。现场见！"
+          }
+        }
+      ],
+      "body": {
+        "en": "It's Sunday now, they moved it. Don't go on Saturday!! (edit: updated the date)",
+        "ko": "일요일로 바뀜, 옮겼대요. 토요일에 가지 마셈!! (수정: 날짜 고침)",
+        "ja": "日曜に変わったよ、移動したって。土曜は行かないで！！（追記：日付直した）",
+        "zh": "改到周日了，挪了。周六别去！！（编辑：改了下日期）"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "old.timer",
+      "time": "09:00",
+      "seedVotes": 38,
+      "body": {
+        "en": "It was on a Sunday last year, so I'd bet it's Sunday again.",
+        "ko": "작년에 일요일이었으니까 올해도 아마 일요일일걸요.",
+        "ja": "去年は日曜だったし、今年もたぶん日曜でしょ。",
+        "zh": "去年是周日，所以我猜今年还是周日。"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "street.watch",
+      "time": "09:10",
+      "seedVotes": 6,
+      "body": {
+        "en": "crew was putting up tents on the east lawn this morning",
+        "ko": "아침에 동쪽 잔디밭에서 텐트 치고 있던데",
+        "ja": "朝、東の芝生広場でテント張ってたよ",
+        "zh": "早上看到有人在东草坪搭帐篷"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "deal.hunter",
+      "time": "09:20",
+      "seedVotes": 5,
+      "body": {
+        "en": "Ice cream truck says they'll be there SATURDAY at 10 sharp. you heard it here first",
+        "ko": "아이스크림 트럭 토요일 10시 정각에 온대요!! 내가 제일 먼저 말함",
+        "ja": "アイスクリームのトラック、土曜10時ぴったりに来るって！ソースは本人",
+        "zh": "冰淇淋车说周六10点准时到！我第一个说的啊"
+      }
+    }
+  ],
+  "profiles": {
+    "night.owl": [
+      {
+        "id": "p1",
+        "time": "09:30",
+        "where": {
+          "en": "Thread: Anyone want to swap festival stalls?",
+          "ko": "스레드: 축제 부스 바꿀 사람?",
+          "ja": "スレッド：お祭りの出店枠、交換したい人",
+          "zh": "帖子：有人想换节日摊位吗"
+        },
+        "body": {
+          "en": "anyone want my Saturday festival stall? honestly fewer people on Saturday would suit me just fine",
+          "ko": "토요일 축제 부스 가져갈 사람? 솔직히 토요일엔 사람 적은 게 나한텐 딱 좋음",
+          "ja": "土曜のお祭りの出店枠いる人？正直、土曜は人が少ないほうがありがたい",
+          "zh": "有人要我周六的摊位吗？说实话周六人少一点对我正好"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p2",
+        "time": "08:55",
+        "where": {
+          "en": "Thread: Pond festival, back in the day",
+          "ko": "스레드: 옛날 연못 축제 기억나는 분",
+          "ja": "スレッド：昔の池まつりの思い出",
+          "zh": "帖子：以前的池塘节"
+        },
+        "body": {
+          "en": "The pond festival was always on Sundays back in my day.",
+          "ko": "예전엔 연못 축제가 늘 일요일이었어요.",
+          "ja": "昔は池まつりっていつも日曜だったよ。",
+          "zh": "以前池塘节一直是周日办的。"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "09:05",
+        "where": {
+          "en": "Thread: Morning jog check-in",
+          "ko": "스레드: 아침 조깅 인증",
+          "ja": "スレッド：朝ラン報告",
+          "zh": "帖子：晨跑打卡"
+        },
+        "body": {
+          "en": "east lawn is full of tents already. saturday's gonna be packed",
+          "ko": "동쪽 잔디밭 벌써 텐트 꽉 참. 토요일 사람 엄청 많겠다",
+          "ja": "東の芝生広場、もうテントだらけ。土曜は混みそう",
+          "zh": "东草坪已经全是帐篷了，周六肯定人挤人"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p4",
+        "time": "09:18",
+        "where": {
+          "en": "Thread: Weekend deals megathread",
+          "ko": "스레드: 주말 할인 정보 모음",
+          "ja": "スレッド：週末お得情報まとめ",
+          "zh": "帖子：周末优惠汇总楼"
+        },
+        "body": {
+          "en": "Ice cream truck CONFIRMED for Saturday's festival. free sprinkles before noon!!",
+          "ko": "아이스크림 트럭 토요일 축제 확정!! 정오 전엔 스프링클 공짜",
+          "ja": "アイスのトラック、土曜のお祭りに来るの確定！！昼までトッピング無料",
+          "zh": "冰淇淋车确定周六来节日！！中午前糖针免费"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "08:25",
+        "where": {
+          "en": "Thread: What's everyone doing this weekend?",
+          "ko": "스레드: 다들 이번 주말 뭐 함?",
+          "ja": "スレッド：みんな週末なにする？",
+          "zh": "帖子：大家这周末干嘛"
+        },
+        "body": {
+          "en": "trying to plan my weekend around the pond festival. saturday or sunday??",
+          "ko": "연못 축제 맞춰서 주말 계획 짜는 중. 토요일임 일요일임??",
+          "ja": "池まつりに合わせて週末の予定立ててる。土曜？日曜？",
+          "zh": "想按池塘节安排周末，到底周六还是周日？？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "08:00",
+      "title": {
+        "en": "Pond festival",
+        "ko": "연못 축제",
+        "ja": "池のお祭り",
+        "zh": "池塘节"
+      },
+      "body": {
+        "en": "The pond festival is on Saturday from 10 AM to 4 PM on the east lawn. No change this year.",
+        "ko": "연못 축제는 토요일 오전 10시~오후 4시, 동쪽 잔디밭에서 열립니다. 올해 변경 사항은 없습니다.",
+        "ja": "池のお祭りは土曜の10時〜16時、東の芝生広場で開催します。今年の変更はありません。",
+        "zh": "池塘节于周六上午10点至下午4点在东草坪举行。今年没有变动。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c1",
+    "evidenceIds": ["e1"],
+    "pattern": "edited-after-votes"
+  },
+  "decoys": [
+    {
+      "commentId": "c2",
+      "reason": "guess",
+      "note": {
+        "en": "old.timer guessed from memory and said 'I'd bet'. Wrong, but there is no sign they knew the real date.",
+        "ko": "old.timer는 기억에 기대 '아마'라고 짐작했어요. 틀렸지만 실제 날짜를 알았다는 흔적은 없어요.",
+        "ja": "old.timer は記憶に頼って「たぶん」と推測しただけ。間違いですが、本当の日付を知っていた形跡はありません。",
+        "zh": "old.timer 凭记忆说“我猜”。说错了，但没有迹象表明他知道真正的日期。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "night.owl first wrote 'Saturday, 10 AM to 4 PM on the east lawn', matching the notice, and the comment collected upvotes. At 09:35 they edited it to say Sunday. The edit history proves they knew the right date before changing it. Their profile even hints at a motive: they wanted fewer people on Saturday.",
+    "ko": "night.owl은 처음에 공지와 같은 '토요일 오전 10시~오후 4시, 동쪽 잔디밭'이라고 써서 추천을 모았어요. 그리고 09:35에 일요일로 고쳤죠. 수정 기록이 바꾸기 전에 맞는 날짜를 알고 있었다는 증거예요. 프로필에는 토요일에 사람이 적기를 바라는 동기까지 보여요.",
+    "ja": "night.owl は最初、お知らせと同じ「土曜の10時〜16時、東の芝生広場」と書いて高評価を集めました。そして09:35に日曜へ書き換えています。編集履歴が、書き換える前に正しい日付を知っていた証拠です。プロフィールには、土曜に人が少ないほうがいいという動機まで見えます。",
+    "zh": "night.owl 最初写的是“周六上午10点到下午4点，在东草坪”，与通知一致，并因此获得点赞。之后在09:35改成了周日。编辑记录证明他改之前就知道正确日期。他的主页甚至透露了动机：希望周六人少一点。"
+  },
+  "timeline": [
+    "s1",
+    "p5",
+    "e1",
+    "p2",
+    "c2",
+    "p3",
+    "c3",
+    "p4",
+    "c4",
+    "p1",
+    "c1"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 00:00 UTC에 올라와요.",
+    "ja": "新しい事件は毎日 00:00 UTC に公開されます。",
+    "zh": "新案件每天 00:00 UTC 发布。"
+  }
+}

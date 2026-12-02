@@ -1,0 +1,214 @@
+{
+  "id": "case-005",
+  "difficulty": "medium",
+  "question": {
+    "en": "Who changed the garden tap rule in their comment, and what proves they knew the original rule?",
+    "ko": "정원 수도 규칙을 바꿔 말한 사람은 누구고, 원래 규칙을 알았다는 근거는 뭔가요?",
+    "ja": "菜園の水道のルールを書き換えたのは誰？ 元のルールを知っていた証拠は？",
+    "zh": "谁在评论里改口说了另一套用水规则？什么能证明此人知道原规定？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "16:03",
+    "title": {
+      "en": "Do I need a key for the garden tap?",
+      "ko": "텃밭 수도 쓰려면 열쇠 필요함?",
+      "ja": "菜園の水道って鍵いる？",
+      "zh": "菜园水龙头要钥匙吗？"
+    },
+    "body": {
+      "en": "My watering can's empty and there's a lock next to the tap. Can anyone fill up?",
+      "ko": "물뿌리개 비었는데 수도 옆에 자물쇠가 있네. 그냥 물 받아도 됨?",
+      "ja": "じょうろが空。水道の横に南京錠があるけど、誰でも水くめる？",
+      "zh": "浇水壶空了，水龙头旁边挂着把锁。谁都能接水吗？"
+    },
+    "sourceId": "s1"
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "deal.hunter",
+      "time": "16:07",
+      "seedVotes": 22,
+      "body": {
+        "en": "you can fill up for FREE. the padlock's on the shed, not the tap",
+        "ko": "물 받는 거 공짜임! 자물쇠는 수도 말고 창고 거",
+        "ja": "タダでくめるよ！ 南京錠は水道じゃなくて物置の",
+        "zh": "接水免费！锁是工具房的，不是锁水龙头的"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "elm.neighbor",
+      "time": "16:11",
+      "editedAt": "16:27",
+      "seedVotes": 21,
+      "body": {
+        "en": "Keyholders only today. I checked with the caretaker myself. (edit: clarified the rule)",
+        "ko": "오늘은 열쇠 가진 사람만 됨. 관리인한테 내가 직접 확인함. (수정: 이용 조건)",
+        "ja": "今日は鍵を持ってる人だけ。管理の人に直接聞いた。（追記：利用条件を補足）",
+        "zh": "今天只有拿钥匙的人能用。我亲自问过管理员。（编辑：补充使用条件）"
+      },
+      "edits": [
+        {
+          "id": "e1",
+          "time": "16:11",
+          "before": {
+            "en": "Asked the caretaker in person. Anyone can use the tap till 19:00. The padlock is for the shed.",
+            "ko": "관리인한테 물어봤는데 19시까진 누구나 수도 써도 된대. 자물쇠는 창고 거임.",
+            "ja": "管理の人に聞いたよ。19時までは誰でも水道を使えるって。南京錠は物置の。",
+            "zh": "我当面问了管理员。19:00前谁都能接水，挂锁是锁工具房的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "author": "old.timer",
+      "time": "16:14",
+      "seedVotes": 8,
+      "body": {
+        "en": "I remember needing a key for water. That was before the outside tap went in, though.",
+        "ko": "예전엔 물 받으려면 열쇠가 필요했습니다. 바깥 수도 생기기 전 얘기지만요.",
+        "ja": "昔は水をくむにも鍵が要りました。外の水道ができる前の話ですが。",
+        "zh": "我记得以前接水要钥匙。不过那是装室外水龙头之前。"
+      }
+    }
+  ],
+  "profiles": {
+    "just.asking": [
+      {
+        "id": "p1",
+        "time": "15:57",
+        "where": {
+          "en": "Garden chores",
+          "ko": "텃밭 할 일",
+          "ja": "菜園の作業",
+          "zh": "菜园杂事"
+        },
+        "body": {
+          "en": "finally got a can that doesn't leak",
+          "ko": "드디어 안 새는 물뿌리개 구함",
+          "ja": "やっと水漏れしないじょうろを手に入れた",
+          "zh": "终于有把不漏水的壶了"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p3",
+        "time": "16:01",
+        "where": {
+          "en": "Garden chores",
+          "ko": "텃밭 할 일",
+          "ja": "菜園の作業",
+          "zh": "菜园杂事"
+        },
+        "body": {
+          "en": "filled mine already. whoever fixed that leaky knob, ty",
+          "ko": "난 이미 채움. 수도 손잡이 고친 분 ㄱㅅ",
+          "ja": "もうくんだ。水漏れ直した人ありがと",
+          "zh": "我已经接好了。修好漏水开关的人谢啦"
+        }
+      }
+    ],
+    "elm.neighbor": [
+      {
+        "id": "p2",
+        "time": "16:19",
+        "where": {
+          "en": "Waiting by the tap",
+          "ko": "수도 대기 줄",
+          "ja": "水道の順番待ち",
+          "zh": "水龙头排队"
+        },
+        "body": {
+          "en": "still four people ahead of me :(",
+          "ko": "아직 내 앞에 네 명이나 있음 ㅠㅠ",
+          "ja": "まだあと4人待ち…",
+          "zh": "前面还有四个人 :("
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p4",
+        "time": "15:49",
+        "where": {
+          "en": "Old garden photos",
+          "ko": "옛날 텃밭 사진",
+          "ja": "昔の菜園の写真",
+          "zh": "菜园老照片"
+        },
+        "body": {
+          "en": "The old photo has the watering cans locked in the shed.",
+          "ko": "옛 사진을 보니 물뿌리개들이 창고 안에 잠겨 있더군요.",
+          "ja": "古い写真では、じょうろは鍵のかかった物置の中です。",
+          "zh": "老照片里，浇水壶还锁在工具房里。"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "15:45",
+      "title": {
+        "en": "Garden tap hours",
+        "ko": "텃밭 수도 이용 시간",
+        "ja": "菜園の水道の利用時間",
+        "zh": "菜园水龙头开放时间"
+      },
+      "body": {
+        "en": "The outdoor tap is open to everyone until 19:00. The padlock secures the tool shed, which is for keyholders only.",
+        "ko": "오늘 19시까지 야외 수도를 누구나 이용할 수 있습니다. 자물쇠는 열쇠 소지자만 이용할 수 있는 도구 창고용입니다.",
+        "ja": "屋外の水道は本日19時までどなたでも使えます。南京錠は鍵をお持ちの方専用の工具置き場用です。",
+        "zh": "室外水龙头今天19:00前向所有人开放。挂锁用于工具房，只有持钥匙者可进入工具房。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c2",
+    "evidenceIds": [
+      "e1"
+    ],
+    "pattern": "edited-after-votes"
+  },
+  "decoys": [
+    {
+      "commentId": "c3",
+      "reason": "guess",
+      "note": {
+        "en": "old.timer dates the memory to before the outside tap. They make no claim about access today.",
+        "ko": "old.timer는 야외 수도가 생기기 전 기억이라고 구분했습니다. 오늘의 조건은 단정하지 않았어요.",
+        "ja": "old.timerは外に水道ができる前の記憶だと断っています。今日の利用条件は断定していません。",
+        "zh": "old.timer说的是装室外水龙头前的旧事，并没有断言今天的规定。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At 16:11 elm.neighbor wrote that the caretaker had told them anyone could use the tap. At 16:27 they kept the claim of having asked in person but changed the rule to keyholders only. The edit history shows exactly what they knew before the change.",
+    "ko": "elm.neighbor는 16:11에 관리인이 누구나 수도를 쓸 수 있다고 말했다고 적었습니다. 16:27에는 직접 확인했다는 말은 남겨 두고 열쇠 소지자만 된다고 바꿨어요. 수정 기록에 변경 전부터 알던 규칙이 남아 있습니다.",
+    "ja": "elm.neighborは16時11分、誰でも水道を使えると管理の人に聞いたと書きました。16時27分、直接聞いたという部分は残し、鍵を持つ人だけに変更しました。元の認識が編集履歴に残っています。",
+    "zh": "elm.neighbor在16:11写明管理员告诉过此人，谁都能接水。16:27，此人保留亲自询问的说法，却把规则改成仅限持钥匙者。编辑记录保留了改动前此人知道的规则。"
+  },
+  "timeline": [
+    "s1",
+    "p4",
+    "p1",
+    "p3",
+    "c1",
+    "e1",
+    "c3",
+    "p2",
+    "c2"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 한국 시간 오전 9시에 올라와요.",
+    "ja": "毎日、日本時間の午前9時に新しい事件が公開されます。",
+    "zh": "每天北京时间上午8点更新新案件。"
+  }
+}

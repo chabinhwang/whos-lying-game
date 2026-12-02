@@ -1,0 +1,277 @@
+{
+  "id": "case-010",
+  "difficulty": "hard",
+  "question": {
+    "en": "Is the mural ready or not? Find who lied on purpose, the proof, and the kind of lie.",
+    "ko": "벽화는 다 끝난 걸까요? 알고도 거짓말한 사람, 그 근거, 거짓말의 종류를 찾아보세요.",
+    "ja": "壁画は完成したの？わざと嘘をついた人、その証拠、嘘の種類を見つけてください。",
+    "zh": "壁画到底完工没有？找出故意说谎的人、证据，以及谎言的类型。"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "14:30",
+    "title": {
+      "en": "Rec center mural: actually finished?",
+      "ko": "체육센터 벽화 진짜 다 됨?",
+      "ja": "レクセンターの壁画、本当に完成した？",
+      "zh": "活动中心的壁画真的画完了吗？"
+    },
+    "body": {
+      "en": "Unveiling's supposed to be Saturday but the scaffolding was still up this morning. Has anyone actually seen it today?",
+      "ko": "토요일에 공개 행사 한다던데 오늘 아침까지 비계가 그대로 있었음. 오늘 직접 본 사람 있음?",
+      "ja": "土曜にお披露目のはずなのに、今朝はまだ足場が組んであった。今日実際に見た人いる？",
+      "zh": "说是周六揭幕，可今早脚手架还在。今天有人亲眼看过吗？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "14:40",
+      "seedVotes": 19,
+      "body": {
+        "en": "unveiling is saturday 11am, the flyer's on every lamppost!! mural's done, see y'all there",
+        "ko": "공개 행사 토요일 11시임!! 가로등마다 전단 붙어 있음. 벽화 완성됐대, 다들 거기서 봐",
+        "ja": "お披露目は土曜11時！！チラシ街灯ごとに貼ってある。壁画完成したって、みんな現地で会おう",
+        "zh": "周六上午11点揭幕！！每根路灯杆上都贴着传单。壁画画完了，到时见"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "elm.neighbor",
+      "time": "15:45",
+      "seedVotes": 15,
+      "body": {
+        "en": "Hi neighbors! I walked over at 3 and checked the wall up close myself. It's completely finished, the scaffolding's only there for cleanup. Unveiling is on!",
+        "ko": "이웃 여러분 안녕하세요! 3시에 직접 걸어가서 벽을 가까이서 확인했어요. 완전히 끝났고, 비계는 정리하려고 남겨 둔 거예요. 공개 행사 그대로 해요!",
+        "ja": "ご近所のみなさんこんにちは！3時に歩いて行って、壁を間近で自分の目で確認しました。完全に仕上がってます。足場は片付けのために残ってるだけ。お披露目は予定どおり！",
+        "zh": "邻居们好！我3点亲自走过去凑近看了，已经全部画完，脚手架只是留着收尾清理用。揭幕照常！"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "street.watch",
+      "time": "15:10",
+      "seedVotes": 26,
+      "sourceId": "s2",
+      "body": {
+        "en": "was there at 3. top left corner is still bare primer, two guys on the scaffolding. not done yet",
+        "ko": "3시에 거기 있었음. 왼쪽 위 모서리 아직 밑칠 상태고 비계에 두 명 올라가 있음. 아직 안 끝남",
+        "ja": "3時に現地いた。左上の角まだ下塗りのまま、足場に二人乗ってる。まだ終わってない",
+        "zh": "3点我在现场。左上角还是底漆，脚手架上有两个人。还没画完"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "deal.hunter",
+      "time": "15:25",
+      "seedVotes": 11,
+      "body": {
+        "en": "One of the painters told me they'd wrap up by Wednesday, so it's DONE. 100%. Free lemonade Saturday, don't be late",
+        "ko": "화가 한 명이 수요일까지 끝낸다고 했음. 그러니까 끝났음 100%. 토요일 레모네이드 공짜니까 늦지 마셈",
+        "ja": "画家の一人が水曜までに終わらせるって言ってた。だから完成、100%。土曜はレモネード無料、遅れないで",
+        "zh": "有个画家跟我说周三前收工，所以肯定完工了，百分百。周六免费柠檬水，别迟到"
+      }
+    }
+  ],
+  "profiles": {
+    "elm.neighbor": [
+      {
+        "id": "p1",
+        "time": "15:14",
+        "where": {
+          "en": "Thread: Riverside market finds",
+          "ko": "스레드: 강변 장터 득템",
+          "ja": "スレッド：川沿いマーケットの戦利品",
+          "zh": "帖子：河滨集市淘货"
+        },
+        "body": {
+          "en": "Still in the peach line across town, since 2:30. Just saw street.watch’s 3 PM wall check on my phone. Their photo is all I’ve seen of the mural today.",
+          "ko": "2시 반부터 동네 반대편 장터에서 복숭아 줄 서는 중. 폰으로 street.watch가 3시에 벽 확인한 글 방금 봄. 오늘 벽화는 그 사진으로 본 게 전부.",
+          "ja": "2時半から街の反対側で桃の列に並んでる。street.watchが3時に壁を見たって投稿、今スマホで見た。今日の壁画はその写真でしか見てないよ。",
+          "zh": "两点半起就在城另一头排队买桃。刚在手机上看到 street.watch 三点去看墙的帖子。我今天只在那张照片里见过壁画。"
+        }
+      },
+      {
+        "id": "p2",
+        "time": "13:20",
+        "where": {
+          "en": "Thread: Weekend plans?",
+          "ko": "스레드: 주말에 뭐 함?",
+          "ja": "スレッド：週末の予定は？",
+          "zh": "帖子：周末干嘛？"
+        },
+        "body": {
+          "en": "Saturday: mural unveiling, then brunch! Already told my cousin to come down for it.",
+          "ko": "토요일엔 벽화 공개 행사 보고 브런치! 사촌한테 벌써 오라고 해 놨어요.",
+          "ja": "土曜は壁画のお披露目を見てブランチ！いとこにもう来てって言っちゃった。",
+          "zh": "周六：看壁画揭幕，然后吃早午餐！已经叫亲戚专门过来了。"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "15:06",
+        "sourceId": "s2",
+        "where": {
+          "en": "Thread: Afternoon walk check-in",
+          "ko": "스레드: 오후 산책 인증",
+          "ja": "スレッド：午後の散歩報告",
+          "zh": "帖子：下午散步打卡"
+        },
+        "body": {
+          "en": "rec center lot rn. mural's close but the top corner is still grey. pic in the mural thread",
+          "ko": "지금 체육센터 주차장. 벽화 거의 다 됐는데 위쪽 모서리 아직 회색임. 사진은 벽화 스레드에",
+          "ja": "今レクセンターの駐車場。壁画ほぼできてるけど上の角まだ灰色。写真は壁画スレに",
+          "zh": "现在在活动中心停车场。壁画快好了，但上面那个角还是灰的。照片发在壁画帖里了"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p4",
+        "time": "14:35",
+        "where": {
+          "en": "Thread: This weekend around town",
+          "ko": "스레드: 이번 주말 동네 일정",
+          "ja": "スレッド：今週末の街の予定",
+          "zh": "帖子：本周末街坊活动"
+        },
+        "body": {
+          "en": "mural unveiling sat 11am!! flyers are up everywhere, free lemonade too",
+          "ko": "벽화 공개 행사 토 11시!! 전단 여기저기 붙어 있음, 레모네이드도 공짜래",
+          "ja": "壁画お披露目 土曜11時！！チラシあちこちに貼ってある、レモネードも無料だって",
+          "zh": "壁画揭幕周六11点！！到处贴着传单，还有免费柠檬水"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p5",
+        "time": "11:10",
+        "where": {
+          "en": "Thread: Rec center news",
+          "ko": "스레드: 체육센터 소식",
+          "ja": "スレッド：レクセンター情報",
+          "zh": "帖子：活动中心消息"
+        },
+        "body": {
+          "en": "Painter told me last week they'd be DONE by Wednesday. FREE lemonade at the unveiling, can't beat that",
+          "ko": "지난주에 화가가 수요일까지 끝낸다고 했음. 공개 행사 때 레모네이드 공짜, 이건 못 참지",
+          "ja": "先週画家が水曜までに終わるって言ってた。お披露目でレモネード無料、これは行くしかない",
+          "zh": "上周画家说周三前就能画完。揭幕有免费柠檬水，不去亏了"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p6",
+        "time": "14:25",
+        "where": {
+          "en": "Thread: Saturday plans?",
+          "ko": "스레드: 토요일 뭐 함?",
+          "ja": "スレッド：土曜の予定",
+          "zh": "帖子：周六计划"
+        },
+        "body": {
+          "en": "is the mural thing still happening saturday?",
+          "ko": "토요일 벽화 행사 하긴 하는 거임?",
+          "ja": "土曜の壁画のやつ、本当にやるの？",
+          "zh": "周六那个壁画活动还办吗？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "flyer",
+      "author": "board.keeper",
+      "time": "09:00",
+      "title": {
+        "en": "Mural unveiling flyer",
+        "ko": "벽화 공개 행사 전단",
+        "ja": "壁画お披露目のチラシ",
+        "zh": "壁画揭幕传单"
+      },
+      "body": {
+        "en": "Come see the finished rec center mural! Unveiling Saturday at 11 AM. Meet the painters, free lemonade.",
+        "ko": "완성된 체육센터 벽화를 보러 오세요! 토요일 오전 11시 공개 행사. 화가들과 만나고 레모네이드도 무료로 드려요.",
+        "ja": "完成したレクセンターの壁画を見に来てください！土曜午前11時にお披露目。画家との交流、レモネードは無料です。",
+        "zh": "快来看完工的活动中心壁画！周六上午11点揭幕，可以见到画家，免费柠檬水。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "photo",
+      "author": "street.watch",
+      "time": "15:05",
+      "title": {
+        "en": "Rec center wall, around 3 PM",
+        "ko": "체육센터 벽, 오후 3시쯤",
+        "ja": "レクセンターの壁、15時ごろ",
+        "zh": "活动中心外墙，下午3点左右"
+      },
+      "body": {
+        "en": "Photo from the parking lot. The mural covers the wall except a bare grey patch of primer in the top-left corner. The scaffolding is still up, with two painters on it.",
+        "ko": "주차장에서 찍은 사진. 벽화가 거의 다 칠해졌지만 왼쪽 위 모서리에 회색 밑칠이 그대로 남아 있다. 비계는 아직 서 있고, 그 위에 화가 두 명이 있다.",
+        "ja": "駐車場から撮った写真。壁画はほぼ全面塗られているが、左上の角に下塗りの灰色が残っている。足場はまだ組まれていて、画家が二人上にいる。",
+        "zh": "从停车场拍的照片。壁画几乎画满了，但左上角还留着一块灰色底漆。脚手架还没拆，上面有两名画家。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c2",
+    "evidenceIds": [
+      "p1"
+    ],
+    "pattern": "borrowed-claim"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s1",
+      "note": {
+        "en": "night.owl went by the unveiling flyer, which advertised a finished mural ahead of time. Wrong, but they passed on what the flyer said: an honest mistake.",
+        "ko": "night.owl은 완성된 벽화를 미리 홍보한 공개 행사 전단을 그대로 믿었어요. 틀렸지만 전단 내용을 옮겼을 뿐이니 정직한 실수예요.",
+        "ja": "night.owl は、完成した壁画を前もって宣伝していたお披露目のチラシを信じただけ。間違いですが、チラシの内容を伝えた正直なミスです。",
+        "zh": "night.owl 相信了提前宣传“壁画完工”的揭幕传单。说错了，但只是转述传单内容，属于无心之失。"
+      }
+    },
+    {
+      "commentId": "c4",
+      "reason": "guess",
+      "note": {
+        "en": "deal.hunter based 'DONE' on what a painter said last week about Wednesday. An old plan stretched into a certainty, but never a claim to have seen the wall.",
+        "ko": "deal.hunter는 지난주에 화가가 수요일까지 끝낸다고 한 말을 근거로 '끝났음'이라고 했어요. 옛 계획을 확신처럼 부풀렸을 뿐, 벽을 직접 봤다고 한 건 아니에요.",
+        "ja": "deal.hunter は、先週画家が言った「水曜までに」を根拠に「完成」と言っただけ。古い予定を確定のように盛ったのであって、壁を見たとは言っていません。",
+        "zh": "deal.hunter 是根据上周画家说的“周三前完工”就断言“画完了”。只是把旧计划夸成了定论，并没说自己亲眼看过。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At 15:14, elm.neighbor wrote that they had been in a peach line across town since 14:30 and had only seen street.watch’s 3 PM photo. Later they claimed to have inspected the wall themselves at 3 and said it was finished. Their own earlier post shows where the check came from. The photo alone shows the unfinished corner but says nothing about who saw it in person.",
+    "ko": "elm.neighbor는 15:14에 14:30부터 동네 반대편에서 복숭아를 사려고 줄을 섰고, street.watch가 3시에 찍은 사진만 봤다고 썼습니다. 뒤이어 3시에 직접 확인했고 벽화가 완성됐다고 했어요. 앞선 글을 보면 누구의 확인을 빌렸는지 알 수 있습니다. 사진만으로는 벽화의 미완성 부분은 보이지만 누가 직접 봤는지는 알 수 없어요.",
+    "ja": "elm.neighborは15時14分、14時半から街の反対側で桃の列に並び、street.watchが3時に撮った写真でしか壁画を見ていないと書きました。その後、3時に自分で現場を見て壁画は完成していたと主張しました。先の投稿から、誰の確認を借りたかが分かります。写真で分かるのは壁画が未完成だということまでです。",
+    "zh": "elm.neighbor在15:14写道，自己从14:30起就在城另一头排队买桃，今天只看过street.watch三点拍的照片。此人后来却声称自己三点到过现场，还说壁画已经完工。先前的帖子交代了消息的来源。照片只能证明壁画没画完，无法说明是谁亲眼看见的。"
+  },
+  "timeline": [
+    "s1",
+    "p5",
+    "p2",
+    "c1",
+    "s2",
+    "c3",
+    "p1",
+    "c4",
+    "c2"
+  ],
+  "teaser": {
+    "en": "Another neighborhood question lands at 00:00 UTC. Check the profiles before you trust it.",
+    "ko": "00:00 UTC에 또 다른 동네 질문이 올라와요. 믿기 전에 프로필부터 열어 보세요.",
+    "ja": "00:00 UTCに次のご近所の質問が届きます。信じる前にプロフィールを開いてみて。",
+    "zh": "00:00 UTC 又有新的街坊提问。相信之前，先点开主页看看。"
+  }
+}

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Preview</title>
+    <style>
+      :root {
+        --bg: #f6f7f8;
+        --card: #ffffff;
+        --ink: #0f1a1c;
+        --muted: #576f76;
+        --line: #dfe5e8;
+        --chip: #eaedef;
+        --accent: #d93900;
+      }
+      :root[data-theme='dark'] {
+        --bg: #0e1113;
+        --card: #0e1113;
+        --ink: #eef1f3;
+        --muted: #8ba2ad;
+        --line: #2a3236;
+        --chip: #222a2e;
+        --accent: #d93900;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 14px/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+        padding: 10px 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        align-items: center;
+      }
+      header strong { font-size: 15px; margin-right: 8px; }
+      .group { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+      .group > span { color: var(--muted); font-size: 12px; margin-right: 2px; }
+      button, select {
+        font: inherit;
+        color: var(--ink);
+        background: var(--chip);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 5px 12px;
+        cursor: pointer;
+      }
+      button[aria-pressed='true'] { background: var(--accent); color: #fff; border-color: var(--accent); }
+      #status { color: var(--muted); font-size: 12px; }
+      main { padding: 24px 16px 80px; display: flex; justify-content: center; }
+      .device { transition: width 0.2s; }
+      .post {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .post-head { padding: 10px 12px 8px; }
+      .post-head .meta { color: var(--muted); font-size: 12px; }
+      .post-head h2 { margin: 4px 0 0; font-size: 17px; line-height: 1.3; }
+      #splash { display: block; width: 100%; height: 512px; border: 0; }
+      .post-foot { padding: 8px 12px; color: var(--muted); font-size: 12px; display: flex; gap: 12px; }
+      #overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        background: rgb(0 0 0 / 0.55);
+        display: none;
+        align-items: center;
+        justify-content: center;
+      }
+      #overlay.open { display: flex; }
+      .sheet {
+        background: var(--card);
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        height: 100%;
+        width: 100%;
+      }
+      .sheet.modal { height: min(860px, 92vh); border-radius: 14px; }
+      .sheet-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 12px;
+        border-bottom: 1px solid var(--line);
+        font-weight: 600;
+      }
+      #game { flex: 1; border: 0; width: 100%; }
+      #toast {
+        position: fixed;
+        left: 50%;
+        bottom: 28px;
+        transform: translateX(-50%);
+        z-index: 40;
+        background: #1f2328;
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 10px;
+        display: none;
+        max-width: 90vw;
+      }
+      #toast.success { background: #0f6e66; }
+      .dialog {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        background: rgb(0 0 0 / 0.5);
+        display: none;
+        align-items: flex-end;
+        justify-content: center;
+      }
+      .dialog.open { display: flex; }
+      .dialog-card {
+        background: var(--card);
+        width: min(420px, 100%);
+        border-radius: 16px 16px 0 0;
+        padding: 18px;
+        display: grid;
+        gap: 10px;
+      }
+      .dialog-card pre {
+        margin: 0;
+        padding: 12px;
+        background: var(--chip);
+        border-radius: 10px;
+        font-size: 15px;
+        white-space: pre-wrap;
+      }
+      .row { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>Who's Lying? · local preview</strong>
+      <div class="group"><span>Post</span><select id="post"></select></div>
+      <div class="group" id="users"><span>User</span></div>
+      <div class="group" id="widths"><span>Width</span></div>
+      <div class="group" id="themes"><span>Theme</span></div>
+      <div class="group">
+        <button id="seed">+25 players</button>
+        <button id="nextday">Next day</button>
+        <button id="friend">Open as friend</button>
+        <button id="reset">Reset</button>
+      </div>
+      <div id="status"></div>
+    </header>
+
+    <main>
+      <div class="device" id="device">
+        <article class="post">
+          <div class="post-head">
+            <div class="meta">Test community · posted by the app · <span id="day"></span></div>
+            <h2 id="post-title"></h2>
+          </div>
+          <iframe id="splash" title="Inline post"></iframe>
+          <div class="post-foot"><span>▲ Vote ▼</span><span>💬 Comments</span><span>↗ Share</span></div>
+        </article>
+      </div>
+    </main>
+
+    <div id="overlay">
+      <div class="sheet" id="sheet">
+        <div class="sheet-bar"><span id="sheet-title">Who's Lying?</span><button id="close" aria-label="Close">✕</button></div>
+        <iframe id="game" title="Expanded game"></iframe>
+      </div>
+    </div>
+
+    <div class="dialog" id="share-dialog">
+      <div class="dialog-card">
+        <strong id="share-title">Share</strong>
+        <pre id="share-text"></pre>
+        <div id="share-data" style="color: var(--muted); font-size: 12px"></div>
+        <div class="row">
+          <button data-close>Close</button>
+          <button id="share-copy">Copy text</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog" id="login-dialog">
+      <div class="dialog-card">
+        <strong>Log in (simulated)</strong>
+        <div style="color: var(--muted)">On Reddit this opens the login flow and reloads the page afterwards.</div>
+        <div class="row">
+          <button data-close>Cancel</button>
+          <button id="login-alice">Log in as alice</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast"></div>
+
+    <script type="module">
+      const $ = (id) => document.getElementById(id);
+      const getCookie = (n) => document.cookie.split('; ').find((c) => c.startsWith(n + '='))?.slice(n.length + 1);
+      const setCookie = (n, v) => {
+        document.cookie = v ? `${n}=${v}; path=/` : `${n}=; path=/; max-age=0`;
+      };
+      const ui = {
+        width: Number(localStorage.getItem('pv.width') || 390),
+        theme: localStorage.getItem('pv.theme') || 'light',
+        share: '',
+        state: null,
+      };
+
+      const call = async (action, body) => {
+        const res = await fetch(`/__preview/${action}`, {
+          method: body ? 'POST' : 'GET',
+          headers: { 'Content-Type': 'application/json' },
+          body: body ? JSON.stringify(body) : undefined,
+        });
+        ui.state = await res.json();
+        return ui.state;
+      };
+
+      const currentPost = () => {
+        const id = getCookie('wl_post') || 't3_demo';
+        return ui.state.posts.find((p) => p.id === id) || ui.state.posts[0];
+      };
+
+      const frameSrc = (entry, extra = {}) => {
+        const post = currentPost();
+        const pd = JSON.stringify({ number: post.number, title: post.titles, difficulty: post.difficulty });
+        const q = new URLSearchParams({ pd, theme: ui.theme, ...extra });
+        if (ui.share) q.set('share', ui.share);
+        return `/${entry}.html?${q}`;
+      };
+
+      const renderSplash = () => {
+        const post = currentPost();
+        $('post-title').textContent = `Who's Lying? #${post.number}: ${post.title}`;
+        $('day').textContent = `${post.day} (${post.kind}, ${post.difficulty})`;
+        $('splash').src = frameSrc('splash', { mode: 'inline' });
+      };
+
+      const renderControls = () => {
+        const s = ui.state;
+        const sel = $('post');
+        const current = currentPost();
+        sel.innerHTML = s.posts.map((p) => `<option value="${p.id}">#${p.number} ${p.kind} · ${p.difficulty} · ${p.day}</option>`).join('');
+        sel.value = current.id;
+        const user = getCookie('wl_user') || '';
+        $('users').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.user === user)));
+        $('widths').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.w) === ui.width)));
+        $('themes').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === ui.theme)));
+        $('device').style.width = `min(${ui.width}px, 100%)`;
+        document.documentElement.dataset.theme = ui.theme;
+        $('status').textContent = `server day ${s.today} · ${s.remaining} cases left in queue${ui.share ? ' · opened from share link' : ''}`;
+      };
+
+      const refreshAll = () => {
+        renderControls();
+        renderSplash();
+        if ($('overlay').classList.contains('open')) $('game').src = frameSrc('game', { mode: 'expanded' });
+      };
+
+      const toast = (t) => {
+        const el = $('toast');
+        el.textContent = t.text;
+        el.className = t.appearance === 'success' ? 'success' : '';
+        el.style.display = 'block';
+        clearTimeout(toast.timer);
+        toast.timer = setTimeout(() => (el.style.display = 'none'), 2600);
+      };
+
+      const openExpanded = () => {
+        const modal = ui.width >= 600;
+        $('sheet').className = modal ? 'sheet modal' : 'sheet';
+        $('sheet').style.width = modal ? 'min(640px, 94vw)' : `min(${ui.width}px, 100%)`;
+        $('game').src = frameSrc('game', { mode: 'expanded' });
+        $('overlay').classList.add('open');
+      };
+
+      const closeExpanded = () => {
+        $('overlay').classList.remove('open');
+        $('game').src = 'about:blank';
+        // Reddit keeps the inline view alive; it hears a focus event on return.
+        $('splash').contentWindow?.dispatchEvent(new Event('focus'));
+      };
+
+      window.addEventListener('message', (e) => {
+        const m = e.data || {};
+        if (m.type === 'expand') { $('sheet-title').textContent = m.title || $('post-title').textContent; openExpanded(); }
+        if (m.type === 'collapse') closeExpanded();
+        if (m.type === 'toast') toast(m.toast);
+        if (m.type === 'share') {
+          $('share-title').textContent = m.title || 'Share';
+          $('share-text').textContent = m.text || '';
+          $('share-data').textContent = m.data ? `link data: ${m.data}` : '';
+          ui.lastShare = m;
+          $('share-dialog').classList.add('open');
+        }
+        if (m.type === 'login') $('login-dialog').classList.add('open');
+      });
+
+      document.querySelectorAll('[data-close]').forEach((b) =>
+        b.addEventListener('click', () => b.closest('.dialog').classList.remove('open'))
+      );
+      $('share-copy').onclick = async () => {
+        try { await navigator.clipboard.writeText(ui.lastShare?.text || ''); toast({ text: 'Copied' }); } catch { toast({ text: 'Copy blocked' }); }
+      };
+      $('login-alice').onclick = () => {
+        setCookie('wl_user', 'alice');
+        $('login-dialog').classList.remove('open');
+        refreshAll();
+      };
+      $('close').onclick = closeExpanded;
+      $('post').onchange = (e) => { setCookie('wl_post', e.target.value); ui.share = ''; refreshAll(); };
+      $('seed').onclick = async () => { await call('seed', { count: 25 }); refreshAll(); toast({ text: 'Added 25 simulated players' }); };
+      $('nextday').onclick = async () => {
+        await call('next-day', {});
+        const last = ui.state.posts[ui.state.posts.length - 1];
+        setCookie('wl_post', last.id);
+        ui.share = '';
+        refreshAll();
+      };
+      $('friend').onclick = () => { ui.share = JSON.stringify({ verdict: 'solved', looks: 2 }); refreshAll(); };
+      $('reset').onclick = async () => {
+        await call('reset', {});
+        setCookie('wl_post', 't3_demo');
+        ui.share = '';
+        try { Object.keys(localStorage).filter((k) => k.startsWith('whos-lying:')).forEach((k) => localStorage.removeItem(k)); } catch {}
+        refreshAll();
+      };
+
+      for (const [label, value] of [['logged out', ''], ['alice', 'alice'], ['bob', 'bob']]) {
+        const b = document.createElement('button');
+        b.textContent = label;
+        b.dataset.user = value;
+        b.onclick = () => { setCookie('wl_user', value); refreshAll(); };
+        $('users').append(b);
+      }
+      for (const w of [320, 390, 600, 880]) {
+        const b = document.createElement('button');
+        b.textContent = w;
+        b.dataset.w = w;
+        b.onclick = () => { ui.width = w; localStorage.setItem('pv.width', w); refreshAll(); };
+        $('widths').append(b);
+      }
+      for (const t of ['light', 'dark']) {
+        const b = document.createElement('button');
+        b.textContent = t;
+        b.dataset.t = t;
+        b.onclick = () => { ui.theme = t; localStorage.setItem('pv.theme', t); refreshAll(); };
+        $('themes').append(b);
+      }
+
+      await call('state');
+      refreshAll();
+    </script>
+  </body>
+</html>

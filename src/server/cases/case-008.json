@@ -1,0 +1,220 @@
+{
+  "id": "case-008",
+  "difficulty": "easy",
+  "question": {
+    "en": "Who knew what was missing before cropping the sign, and where is the full photo?",
+    "ko": "뭐가 사라졌는지 알고도 안내문을 자른 사람은 누구고, 전체 사진은 어디 있나요?",
+    "ja": "何がなくなったかを知りながら写真を切り取ったのは誰？ 元の写真はどこ？",
+    "zh": "谁明知丢的是什么，还裁掉了告示的一部分？完整照片在哪里？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "12:15",
+    "title": {
+      "en": "Who's missing a tabby called Pepper?",
+      "ko": "페퍼라는 줄무늬 고양이 잃어버린 사람?",
+      "ja": "ペッパーっていうキジトラ、誰か探してる？",
+      "zh": "谁家走丢了一只叫胡椒的虎斑猫？"
+    },
+    "body": {
+      "en": "Someone sent me the top half of a lost-cat sign. Does anyone have the whole thing?",
+      "ko": "고양이 찾는 종이 윗부분만 전달받았는데 전체 사진 있는 사람?",
+      "ja": "迷い猫の貼り紙、上半分だけ回ってきた。全部写ってるの持ってる人いる？",
+      "zh": "有人只发给我寻猫告示的上半截。谁有完整版？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "street.watch",
+      "time": "12:19",
+      "seedVotes": 13,
+      "body": {
+        "en": "my photo. i made that crop. it's an actual tabby, not the puppet-show prop",
+        "ko": "내가 찍고 자른 사진임. 인형극 소품 말고 진짜 고양이임",
+        "ja": "撮ったのも切ったのも自分。人形劇の小道具じゃなくて本物のキジトラだよ",
+        "zh": "我拍的，也是我裁的。是真虎斑猫，不是木偶戏的道具"
+      },
+      "sourceId": "s1"
+    },
+    {
+      "id": "c2",
+      "author": "elm.neighbor",
+      "time": "12:22",
+      "seedVotes": 26,
+      "body": {
+        "en": "pretty sure that's the felt cat. kept the full photo in the show thread",
+        "ko": "펠트 고양이 같은데. 공연 글에 전체 사진 남겨뒀음",
+        "ja": "フェルトの猫だと思う。劇のスレに全体の写真残してあるよ",
+        "zh": "看着像那只毛毡猫。演出帖里我留了完整照片"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "night.owl",
+      "time": "12:24",
+      "seedVotes": 6,
+      "body": {
+        "en": "the tabby that naps by the bins is there rn. same one maybe??",
+        "ko": "분리수거장 옆에서 자는 줄무늬 고양이는 지금 거기 있음. 걔인가??",
+        "ja": "ごみ置き場のそばで寝るキジトラなら今いるよ。同じ子かな？？",
+        "zh": "垃圾桶旁常趴着的虎斑现在就在那儿。是同一只吗？？"
+      }
+    }
+  ],
+  "profiles": {
+    "just.asking": [
+      {
+        "id": "p1",
+        "time": "12:13",
+        "where": {
+          "en": "Help with the notice",
+          "ko": "안내문 좀 봐줘",
+          "ja": "貼り紙について",
+          "zh": "有人看过告示吗"
+        },
+        "body": {
+          "en": "can't read past the name on this pic",
+          "ko": "이 사진은 이름 다음부터 안 보임",
+          "ja": "この写真、名前から下が見えない",
+          "zh": "这图只能看到名字那一行"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "12:12",
+        "where": {
+          "en": "Hall entrance",
+          "ko": "회관 입구",
+          "ja": "集会所の入口",
+          "zh": "会堂门口"
+        },
+        "body": {
+          "en": "i cut a version that would fit the thread",
+          "ko": "글에 올리기 좋게 잘라봄",
+          "ja": "スレに貼りやすいように切ってみた",
+          "zh": "裁了一版方便发帖"
+        }
+      }
+    ],
+    "elm.neighbor": [
+      {
+        "id": "p2",
+        "time": "12:09",
+        "where": {
+          "en": "Puppet show chat",
+          "ko": "인형극 잡담",
+          "ja": "人形劇の雑談",
+          "zh": "木偶戏闲聊"
+        },
+        "body": {
+          "en": "saving the full photo here before it gets buried",
+          "ko": "채팅에 묻히기 전에 전체 사진 여기 남겨둠",
+          "ja": "流れちゃう前に全体の写真こっちに置いとく",
+          "zh": "趁聊天记录还没刷走，把整张存这儿"
+        },
+        "sourceId": "s2"
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p4",
+        "time": "12:17",
+        "where": {
+          "en": "By the bins",
+          "ko": "분리수거장 옆",
+          "ja": "ごみ置き場のそば",
+          "zh": "垃圾桶旁"
+        },
+        "body": {
+          "en": "stripey one has claimed the sunny spot again lol",
+          "ko": "줄무늬 걔 또 햇볕 자리 차지함 ㅋㅋ",
+          "ja": "しましまの子、またひなた独占してるw",
+          "zh": "那只条纹猫又把晒太阳的位置占了哈哈"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "screenshot",
+      "author": "street.watch",
+      "time": "12:11",
+      "title": {
+        "en": "Top half of the sign",
+        "ko": "안내문 윗부분",
+        "ja": "貼り紙の上半分",
+        "zh": "告示上半截"
+      },
+      "body": {
+        "en": "MISSING: Pepper, striped tail. Last seen by the hall door. The image ends below the drawing.",
+        "ko": "찾습니다: 줄무늬 꼬리의 페퍼. 마지막으로 본 곳은 회관 문 앞. 사진은 그림 바로 아래에서 잘려 있습니다.",
+        "ja": "探しています：しましまのしっぽのペッパー。最後に見かけたのは集会所の入口。画像は絵の下で切れています。",
+        "zh": "寻找胡椒，条纹尾巴。最后出现在会堂门口。截图在图画下方截断。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "photo",
+      "author": "street.watch",
+      "time": "12:06",
+      "title": {
+        "en": "Whole hall-door sign",
+        "ko": "회관 문 안내문 전체",
+        "ja": "集会所入口の貼り紙全体",
+        "zh": "会堂门口告示全图"
+      },
+      "body": {
+        "en": "Below the drawing: “Pepper is a felt puppet. Return to the stage box.” Original caption by street.watch: “Lost felt cat from today's show. Took this at the hall.”",
+        "ko": "그림 아래: “페퍼는 펠트 인형입니다. 무대 상자에 돌려놓아 주세요.” street.watch의 원본 사진 설명: “오늘 공연에서 잃어버린 펠트 고양이. 회관에서 찍음.”",
+        "ja": "絵の下は「ペッパーはフェルトの人形です。舞台の箱にお戻しください」。street.watchの元投稿には「今日の劇でなくなったフェルト猫。集会所で撮った」とあります。",
+        "zh": "图画下方写着：“胡椒是毛毡玩偶，请放回舞台旁的箱子。”street.watch发原图时写：“今天演出丢了毛毡猫，在会堂拍的。”"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c1",
+    "evidenceIds": [
+      "s2"
+    ],
+    "pattern": "cropped-screenshot"
+  },
+  "decoys": [
+    {
+      "commentId": "c3",
+      "reason": "guess",
+      "note": {
+        "en": "night.owl saw a real neighborhood cat and asked if it matched.",
+        "ko": "night.owl는 실제 동네 고양이를 보고 같은 고양이인지 물어봤어요.",
+        "ja": "night.owlは近所の本物の猫を見て、同じ猫か尋ねました。",
+        "zh": "night.owl看到的是街坊的一只真猫，只问是不是同一只。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The bottom of the notice identifies Pepper as a puppet. Before cropping it, street.watch uploaded the whole photo at 12:06 with a caption calling it a felt cat. That caption shows they knew what the notice meant.",
+    "ko": "안내문 아랫부분을 보면 페퍼는 인형입니다. street.watch도 자르기 전인 12:06에 전체 사진을 올리면서 펠트 고양이라고 썼어요. 이 설명에 안내문의 뜻을 알고 있었다는 사실이 드러납니다.",
+    "ja": "貼り紙の下半分にはペッパーが人形だとあります。street.watchは切り取る前の12時06分、全体の写真にフェルト猫だと添えていました。その一言から内容を知っていたと分かります。",
+    "zh": "告示下半截说明胡椒是玩偶。裁剪之前，street.watch在12:06发过全图，说明里也写明是毛毡猫。这条说明证明此人早就知道告示的意思。"
+  },
+  "timeline": [
+    "s2",
+    "p2",
+    "s1",
+    "p3",
+    "p1",
+    "p4",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 한국 시간 오전 9시에 올라와요.",
+    "ja": "毎日、日本時間の午前9時に新しい事件が公開されます。",
+    "zh": "每天北京时间上午8点更新新案件。"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "id": "case-001",
+  "difficulty": "medium",
+  "question": {
+    "en": "Who reposted the old notice after already knowing it was corrected, and what shows they knew?",
+    "ko": "정정된 걸 이미 알고도 옛 공지를 다시 올린 사람은 누구이고, 알고 있었다는 근거는 무엇일까요?",
+    "ja": "訂正をすでに知りながら古いお知らせを再投稿したのは誰で、知っていた証拠は何でしょう？",
+    "zh": "谁明知通知已经更正，却又转发了旧通知？什么能证明他早就知道？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "17:40",
+    "title": {
+      "en": "Is the Saturday night market actually cancelled?",
+      "ko": "토요일 야시장 취소된 거 맞음?",
+      "ja": "土曜のナイトマーケットって本当に中止？",
+      "zh": "周六夜市是真的取消了吗？"
+    },
+    "body": {
+      "en": "Saw a flyer saying it's off because of the rain forecast. Anyone know for sure before I drag myself out there?",
+      "ko": "비 예보 때문에 취소라는 전단 봤는데 진짜임? 괜히 나갔다가 허탕 칠까 봐 물어봄",
+      "ja": "雨予報で中止ってチラシ見たんだけど、確定？無駄足は嫌なので知ってる人いたら教えて",
+      "zh": "看到传单说预报有雨所以取消了，真的假的？不想白跑一趟，有知道的吗"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "street.watch",
+      "time": "18:40",
+      "seedVotes": 41,
+      "sourceId": "s0",
+      "body": {
+        "en": "just checked, it's all cancelled. notice is right here, don't bother going",
+        "ko": "방금 확인함. 전부 취소임. 공지 여기 있으니까 가지 마셈",
+        "ja": "今確認した。全部中止。お知らせ貼っとくから行かなくていいよ",
+        "zh": "刚确认了，全部取消。通知贴这儿了，别去了"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "night.owl",
+      "time": "17:50",
+      "seedVotes": 12,
+      "body": {
+        "en": "PSA: night market is cancelled, the board literally just posted it. stay dry everyone!!",
+        "ko": "야시장 취소래요!! 방금 게시판에 공지 올라옴. 다들 비 조심ㅠㅠ",
+        "ja": "速報：ナイトマーケット中止だって！さっき掲示板に出てた。みんな濡れないようにね！！",
+        "zh": "公告栏刚发的，夜市取消了！！大家注意别淋雨"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "deal.hunter",
+      "time": "18:05",
+      "seedVotes": 7,
+      "body": {
+        "en": "Noooo, the dumpling stall was doing two-for-one this Saturday. Brutal.",
+        "ko": "아 안 돼… 만두 가게 토요일에 1+1 한다 했는데ㅠ",
+        "ja": "えー、餃子の屋台、土曜は1個買うともう1個タダの予定だったのに…つら",
+        "zh": "啊啊啊，饺子摊本来周六买一送一的，好亏"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "old.timer",
+      "time": "18:30",
+      "seedVotes": 3,
+      "body": {
+        "en": "Pretty sure they moved it into the Community Hall. Saw them setting up on my way past, fwiw.",
+        "ko": "주민회관으로 옮겨서 하는 걸로 알아요. 지나가다 준비하는 거 봤어요.",
+        "ja": "公民館に移してやるはずだよ。通りがかりに準備してるの見たし。",
+        "zh": "应该是挪到社区礼堂办了，我路过看到在布置，供参考。"
+      }
+    }
+  ],
+  "profiles": {
+    "street.watch": [
+      {
+        "id": "p1",
+        "time": "18:20",
+        "where": {
+          "en": "Thread: what are we doing if it rains this weekend",
+          "ko": "스레드: 주말에 비 오면 다들 뭐 함?",
+          "ja": "スレッド：週末雨だったら何する？",
+          "zh": "帖子：周末下雨大家干嘛"
+        },
+        "body": {
+          "en": "standing outside the Community Hall rn, they're carrying all the market stalls inside",
+          "ko": "지금 주민회관 앞인데 야시장 가판대 다 안으로 옮기는 중",
+          "ja": "今公民館の前。マーケットの屋台、全部中に運び込んでるとこ",
+          "zh": "现在就在社区礼堂门口，夜市的摊位正被搬进去"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p2",
+        "time": "17:48",
+        "where": {
+          "en": "Thread: Things happening this weekend?",
+          "ko": "스레드: 이번 주말 동네 행사 정리",
+          "ja": "スレッド：今週末のイベントまとめ",
+          "zh": "帖子：本周末活动汇总"
+        },
+        "body": {
+          "en": "board just posted the market's off because of rain. sharing so nobody gets soaked!",
+          "ko": "방금 게시판에 비 때문에 야시장 취소래요. 비 맞고 헛걸음하는 사람 없게 공유함!",
+          "ja": "掲示板で雨のためマーケット中止って出た。濡れる人が出ないように共有！",
+          "zh": "公告栏刚说下雨夜市取消，转一下，免得有人白淋雨！"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p3",
+        "time": "18:25",
+        "sourceId": "s1",
+        "where": {
+          "en": "Thread: Who's got the Community Hall tonight?",
+          "ko": "스레드: 오늘 밤 주민회관 누가 빌렸음?",
+          "ja": "スレッド：今夜の公民館、誰が使ってる？",
+          "zh": "帖子：今晚社区礼堂谁在用？"
+        },
+        "body": {
+          "en": "Hall's booked for the market tonight. Same thing they did the rainy year back in 2019, if I remember right.",
+          "ko": "오늘 밤 회관은 야시장 예약이에요. 2019년 비 많이 오던 해에도 이렇게 했었죠.",
+          "ja": "今夜のホールはマーケットで予約済み。2019年の雨の年も同じだったはず。",
+          "zh": "今晚礼堂是夜市订的。没记错的话，2019年那个雨年也是这么办的。"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p4",
+        "time": "18:00",
+        "where": {
+          "en": "Thread: Best night market stalls, go",
+          "ko": "스레드: 야시장 부스 추천 좀",
+          "ja": "スレッド：ナイトマーケットのおすすめ屋台",
+          "zh": "帖子：夜市哪个摊最值得去"
+        },
+        "body": {
+          "en": "DUMPLING STALL IS DOING TWO-FOR-ONE THIS SATURDAY. best deal of the month, not even close",
+          "ko": "만두 가게 이번 토요일 1+1!!! 이번 달 최고 딜 ㄹㅇ",
+          "ja": "餃子の屋台、今週土曜は1個買うと1個タダ！！今月一番のお得情報",
+          "zh": "饺子摊这周六买一送一！！！本月最佳，没有之一"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "17:35",
+        "where": {
+          "en": "Thread: Free stuff to do this week?",
+          "ko": "스레드: 이번 주 공짜로 할 만한 거?",
+          "ja": "スレッド：今週タダで楽しめること",
+          "zh": "帖子：这周有啥免费活动？"
+        },
+        "body": {
+          "en": "is the night market still on this week? anyone?",
+          "ko": "이번 주 야시장 하긴 함? 아는 사람?",
+          "ja": "今週ナイトマーケットってやる？誰か知ってる？",
+          "zh": "这周夜市还办吗？有人知道吗？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "17:30",
+      "title": {
+        "en": "Saturday night market",
+        "ko": "토요일 야시장",
+        "ja": "土曜のナイトマーケット",
+        "zh": "周六夜市"
+      },
+      "body": {
+        "en": "Because of the rain forecast, Saturday's night market is cancelled.",
+        "ko": "비 예보로 토요일 야시장을 취소합니다.",
+        "ja": "雨の予報のため、土曜のナイトマーケットは中止します。",
+        "zh": "因预报有雨，周六夜市取消。"
+      }
+    },
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "18:10",
+      "title": {
+        "en": "Correction: the market moves indoors",
+        "ko": "정정: 야시장 실내 진행",
+        "ja": "訂正：マーケットは屋内で開催",
+        "zh": "更正：夜市改到室内"
+      },
+      "body": {
+        "en": "Correction: only the outdoor stage show is cancelled. The night market runs as normal inside the Community Hall, 6 to 10 PM.",
+        "ko": "정정합니다. 취소되는 건 야외 공연뿐입니다. 야시장은 주민회관 실내에서 18시~22시 정상 운영합니다.",
+        "ja": "訂正します。中止は屋外ステージのみです。ナイトマーケットは公民館の屋内で18時〜22時に通常どおり開催します。",
+        "zh": "更正：取消的只有户外舞台表演。夜市照常在社区礼堂室内举办，时间18点至22点。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c1",
+    "evidenceIds": ["p1"],
+    "pattern": "stale-repost"
+  },
+  "decoys": [
+    {
+      "commentId": "c2",
+      "reason": "honest-mistake",
+      "consistentWith": "s0",
+      "note": {
+        "en": "night.owl posted at 17:50, before the 18:10 correction. It matched the only notice at the time: an honest mistake, not a lie.",
+        "ko": "night.owl은 18:10 정정 공지보다 앞선 17:50에 썼어요. 당시 유일한 공지와 일치했으니 거짓말이 아니라 정직한 실수예요.",
+        "ja": "night.owl が書いたのは18:10の訂正より前の17:50。当時唯一のお知らせと一致していたので、嘘ではなく正直なミスです。",
+        "zh": "night.owl 在17:50发帖，早于18:10的更正。那时它和唯一的通知一致，是无心之失，不是说谎。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "street.watch reposted the old 17:30 notice at 18:40. But at 18:20 they had written from outside the Community Hall that stalls were being carried inside, so they already knew the market was going ahead. The 18:10 correction notice proves the comment was wrong, but not that they knew, which is why it only earns a partial.",
+    "ko": "street.watch는 18:40에 17:30의 옛 공지를 다시 올렸어요. 그런데 18:20에 주민회관 앞에서 가판대를 안으로 옮기고 있다고 직접 썼죠. 야시장이 열린다는 걸 이미 알았다는 뜻이에요. 18:10 정정 공지는 댓글이 틀렸다는 건 보여 주지만 알고 있었다는 증거는 아니라서, 그걸 근거로 고르면 부분 해결이에요.",
+    "ja": "street.watch は18:40に17:30の古いお知らせを再投稿しました。ところが18:20には公民館の前から、屋台が中に運ばれていると自分で書いています。マーケットが開かれると知っていたということです。18:10の訂正はコメントが間違っていることは示しますが、知っていた証拠ではないので、それを選ぶと一部解決になります。",
+    "zh": "street.watch 在18:40转发了17:30的旧通知。可他在18:20亲口写过自己在社区礼堂门口，看到摊位正被搬进去，说明他早知道夜市照常举办。18:10的更正能证明评论错了，却不能证明他知情，所以选它只算部分破案。"
+  },
+  "timeline": ["s0", "p5", "c2", "c3", "s1", "p1", "c4", "c1"],
+  "teaser": {
+    "en": "Is the corner bakery really closing for good?",
+    "ko": "모퉁이 빵집이 정말 문을 닫을까?",
+    "ja": "角のパン屋は本当に閉店するの？",
+    "zh": "街角面包店真的要关门了吗？"
+  }
+}

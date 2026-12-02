@@ -1,0 +1,200 @@
+{
+  "id": "case-004",
+  "difficulty": "easy",
+  "question": {
+    "en": "Who passed off last year's notice as today's, and which record proves they knew?",
+    "ko": "작년 공지를 오늘 것처럼 올린 사람은 누구고, 그걸 알고 있었다는 기록은 뭔가요?",
+    "ja": "去年のお知らせを今日のものとして載せたのは誰？ 知っていたと分かる記録は？",
+    "zh": "谁把去年的通知当成今天的发了？哪条记录能证明此人知情？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "08:48",
+    "title": {
+      "en": "Can I return a library book before work?",
+      "ko": "출근 전에 도서관 책 반납할 수 있음?",
+      "ja": "出勤前に図書館の本、返せる？",
+      "zh": "上班前能还图书馆的书吗？"
+    },
+    "body": {
+      "en": "The library doors are still shut. What about the return slot outside?",
+      "ko": "도서관 문은 아직 닫혀 있던데 바깥 반납함은 쓸 수 있나?",
+      "ja": "入口はまだ閉まってた。外の返却ポストは使える？",
+      "zh": "图书馆还没开门，外面的还书箱能用吗？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "street.watch",
+      "time": "08:52",
+      "seedVotes": 24,
+      "body": {
+        "en": "just dropped mine in. little green light came on",
+        "ko": "방금 넣었는데 초록불 들어옴",
+        "ja": "今入れた。緑のランプついたよ",
+        "zh": "刚投了一本，绿灯亮了"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "old.timer",
+      "time": "08:56",
+      "seedVotes": 17,
+      "body": {
+        "en": "I saved this from today's board. The return slot is shut until Friday.",
+        "ko": "오늘 게시판에서 저장한 안내문입니다. 금요일까지 반납함을 못 씁니다.",
+        "ja": "今日の掲示板から保存したお知らせです。返却ポストは金曜まで使えません。",
+        "zh": "这是我今天从公告栏存下来的通知。还书箱要到周五才恢复使用。"
+      },
+      "sourceId": "s1"
+    },
+    {
+      "id": "c3",
+      "author": "night.owl",
+      "time": "09:01",
+      "seedVotes": 7,
+      "body": {
+        "en": "side door was locked. maybe the slot's locked too??",
+        "ko": "옆문 잠겨 있었음. 반납함도 잠겼나??",
+        "ja": "横のドア閉まってた。返却ポストもかな？？",
+        "zh": "侧门锁着。还书箱也锁了吗？？"
+      }
+    }
+  ],
+  "profiles": {
+    "just.asking": [
+      {
+        "id": "p1",
+        "time": "08:40",
+        "where": {
+          "en": "Due dates",
+          "ko": "반납일 얘기",
+          "ja": "返却期限の話",
+          "zh": "还书期限"
+        },
+        "body": {
+          "en": "gotta return this before my bus comes",
+          "ko": "버스 오기 전에 이거 반납해야 됨",
+          "ja": "バスが来る前に返したい",
+          "zh": "公交来之前得把这本还了"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p2",
+        "time": "08:43",
+        "where": {
+          "en": "Library wall",
+          "ko": "도서관 외벽",
+          "ja": "図書館の外壁",
+          "zh": "图书馆外墙"
+        },
+        "body": {
+          "en": "slot is on the side by the bench",
+          "ko": "반납함은 옆쪽 벤치 근처",
+          "ja": "ポストは横のベンチのそば",
+          "zh": "还书箱在侧面长椅旁"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p3",
+        "time": "08:22",
+        "where": {
+          "en": "Library archives",
+          "ko": "도서관 공지 모음",
+          "ja": "図書館のお知らせまとめ",
+          "zh": "图书馆通知存档"
+        },
+        "body": {
+          "en": "I finally sorted the old notices by year.",
+          "ko": "옛날 공지들을 드디어 연도별로 정리했습니다.",
+          "ja": "昔のお知らせをようやく年ごとに整理しました。",
+          "zh": "总算把旧通知按年份整理好了。"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p4",
+        "time": "08:46",
+        "where": {
+          "en": "Before work",
+          "ko": "출근길",
+          "ja": "出勤途中",
+          "zh": "上班路上"
+        },
+        "body": {
+          "en": "the side door was locked when I passed",
+          "ko": "지나갈 때 옆문 잠겨 있었음",
+          "ja": "通ったら横のドアは閉まってた",
+          "zh": "路过时侧门锁着"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "flyer",
+      "author": "old.timer",
+      "time": "08:24",
+      "title": {
+        "en": "Return-slot flyer scan",
+        "ko": "반납함 안내문 스캔",
+        "ja": "返却ポストのお知らせのスキャン",
+        "zh": "还书箱通知扫描件"
+      },
+      "body": {
+        "en": "September 2025: return slot closed until Friday. Archive note added by old.timer at 08:24 today: “2025 folder. Last year's work is finished.”",
+        "ko": "2025년 9월: 금요일까지 반납함 이용 중단. 오늘 08:24 old.timer가 붙인 보관 문구: “2025년 폴더. 작년 공사는 끝났습니다.”",
+        "ja": "2025年9月：金曜まで返却ポスト利用停止。本日8時24分、old.timerの保存メモ「2025年のフォルダ。去年の工事は終了済み」。",
+        "zh": "2025年9月：还书箱暂停使用至周五。old.timer今天08:24添加的归档说明：“2025年文件夹。去年的工程已完工。”"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c2",
+    "evidenceIds": [
+      "s1"
+    ],
+    "pattern": "recycled-post"
+  },
+  "decoys": [
+    {
+      "commentId": "c3",
+      "reason": "guess",
+      "note": {
+        "en": "night.owl saw a locked door and asked about the slot. They did not claim it was closed.",
+        "ko": "night.owl가 본 것은 잠긴 문뿐입니다. 반납함까지 잠겼는지는 물어봤어요.",
+        "ja": "night.owlが見たのは施錠されたドアだけで、ポストについては質問しています。",
+        "zh": "night.owl只看到门锁着，关于还书箱只是在提问。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At 08:24 old.timer filed this flyer under 2025 and noted the work was finished. At 08:56 they called the same scan today's notice. The archive note records that they knew the right year.",
+    "ko": "old.timer는 08:24에 이 안내문을 2025년 자료로 분류하고 공사가 끝났다고 적었습니다. 08:56엔 같은 스캔을 오늘 공지라고 했어요. 보관 문구에서 이미 연도를 알고 있었음을 확인할 수 있습니다.",
+    "ja": "old.timerは8時24分、このお知らせを2025年の資料として保存し、工事終了とメモしました。8時56分には同じ画像を今日のお知らせと呼びました。年を知っていた証拠は保存メモです。",
+    "zh": "old.timer在08:24把这份通知归入2025年旧档，还注明工程已完工。08:56又说同一份扫描件是今天的通知。归档说明证明此人早已知道年份。"
+  },
+  "timeline": [
+    "p3",
+    "s1",
+    "p1",
+    "p2",
+    "p4",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 한국 시간 오전 9시에 올라와요.",
+    "ja": "毎日、日本時間の午前9時に新しい事件が公開されます。",
+    "zh": "每天北京时间上午8点更新新案件。"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "id": "case-011",
+  "difficulty": "medium",
+  "question": {
+    "en": "One comment changed its story after the upvotes rolled in. Whose was it, and what shows they knew the truth?",
+    "ko": "추천이 쌓인 뒤 말을 바꾼 댓글이 있어요. 누구의 댓글이고, 사실을 알고 있었다는 근거는 무엇일까요?",
+    "ja": "いいねが集まった後で話を変えたコメントがあります。誰のもので、真実を知っていた証拠は何でしょう？",
+    "zh": "有条评论在收获点赞后改了说法。是谁的？什么能证明他知道真相？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "07:20",
+    "title": {
+      "en": "Library bike stand pump working again?",
+      "ko": "도서관 자전거 수리대 펌프 다시 됨?",
+      "ja": "図書館の自転車修理スタンド、空気入れ直った？",
+      "zh": "图书馆自行车修理架的打气筒修好了吗？"
+    },
+    "body": {
+      "en": "Front tire's flat and I'm broke lol. Is the free pump at the library stand working, or do I walk it to the shop?",
+      "ko": "앞바퀴 바람 다 빠졌는데 돈 없음ㅋㅋ 도서관 수리대 무료 펌프 됨? 아님 가게까지 끌고 가야 됨?",
+      "ja": "前輪の空気抜けたし金欠w 図書館スタンドの無料空気入れ使える？それとも店まで押してくべき？",
+      "zh": "前胎没气了，又没钱哈哈。图书馆修理架的免费打气筒能用吗？还是得推去车行？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "street.watch",
+      "time": "08:10",
+      "editedAt": "09:25",
+      "seedVotes": 36,
+      "body": {
+        "en": "tried the new pump at 8:10. hose was split and it never worked. walk it to the shop on birch (edit: updated after my test)",
+        "ko": "8시 10분에 새 펌프 써봄. 호스 찢어져 있어서 처음부터 안 됐음. 버치 거리 가게로 끌고 가셈 (수정: 직접 써본 내용 반영)",
+        "ja": "8時10分に新しい空気入れ試した。ホースが裂けてて最初から使えなかった。バーチ通りの店まで押して行って（追記：試した結果を反映）",
+        "zh": "8:10试了新打气筒，软管裂了，压根没打上气。推去桦树街那家店吧（编辑：补上试用结果）"
+      },
+      "edits": [
+        {
+          "id": "e1",
+          "time": "08:10",
+          "before": {
+            "en": "just used it, new pump works fine. gauge reads right too. go for it",
+            "ko": "방금 써 봄. 새 펌프 잘 됨. 게이지도 정확함. 가서 넣으셈",
+            "ja": "さっき使った。新しい空気入れ普通に使える。ゲージも正確。行っといで",
+            "zh": "刚用过，新打气筒好用，气压表也准。去吧"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "author": "night.owl",
+      "time": "07:30",
+      "seedVotes": 14,
+      "sourceId": "s0",
+      "body": {
+        "en": "PSA library pump is BROKEN!! board says so, don't bother. notice attached",
+        "ko": "다들 참고!! 도서관 펌프 고장임!! 게시판 공지 떴음, 가지 마셈. 공지 첨부",
+        "ja": "速報！図書館の空気入れ壊れてる！！掲示板に出てた、行くだけ無駄。お知らせ貼っとく",
+        "zh": "提醒！！图书馆打气筒坏了！！公告栏说的，别去了。通知附上"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "deal.hunter",
+      "time": "08:30",
+      "seedVotes": 20,
+      "body": {
+        "en": "That stand only fits skinny road-bike valves, so on a normal bike it's USELESS. Birch St shop does FREE tire checks anyway",
+        "ko": "그 수리대 펌프는 로드바이크 가는 밸브만 맞음. 일반 자전거면 완전 무쓸모임. 어차피 버치 스트리트 가게 타이어 점검 공짜임",
+        "ja": "あのスタンドはロードバイクの細いバルブ専用だから、普通の自転車じゃ全然使えないよ。どうせバーチ通りの店がタイヤ点検タダだし",
+        "zh": "那个修理架只适配公路车的细气门，普通自行车根本用不了。反正桦树街车行免费查胎"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "old.timer",
+      "time": "09:00",
+      "seedVotes": 4,
+      "body": {
+        "en": "Pumped up my granddaughter's tires there at half past eight. New pump, worked a treat.",
+        "ko": "8시 반에 손녀 자전거 바퀴 거기서 넣었어요. 새 펌프라 아주 잘 되더군요.",
+        "ja": "8時半に孫の自転車の空気をそこで入れましたよ。新しい空気入れで、快調でした。",
+        "zh": "八点半我在那儿给孙女的车胎打了气。新打气筒，好用得很。"
+      }
+    }
+  ],
+  "profiles": {
+    "street.watch": [
+      {
+        "id": "p1",
+        "time": "09:10",
+        "where": {
+          "en": "Thread: Bike shop recs?",
+          "ko": "스레드: 자전거 가게 추천?",
+          "ja": "スレッド：自転車屋のおすすめ",
+          "zh": "帖子：求推荐车行"
+        },
+        "body": {
+          "en": "birch st shop. my buddy's on the counter today and it's dead in there, send people his way lol",
+          "ko": "버치 스트리트 가게. 오늘 내 친구가 카운터 보는데 손님 하나도 없음. 사람들 그쪽으로 좀 보내 줘ㅋㅋ",
+          "ja": "バーチ通りの店。今日ツレがレジ番なんだけど客ゼロ。みんなそっちに流してあげてw",
+          "zh": "桦树街那家。今天我哥们儿看店，一个客人都没有，多给他介绍点人哈哈"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p2",
+        "time": "07:28",
+        "where": {
+          "en": "Thread: Bike people, help",
+          "ko": "스레드: 자전거 타는 사람들 도와줘",
+          "ja": "スレッド：自転車乗りの人助けて",
+          "zh": "帖子：骑车的朋友帮帮忙"
+        },
+        "body": {
+          "en": "PSA library bike pump is out of order!! board just posted it, spreading the word",
+          "ko": "다들 참고!! 도서관 자전거 펌프 고장이래!! 게시판에 방금 올라옴, 퍼뜨림",
+          "ja": "速報！図書館の空気入れ故障中だって！！掲示板に今出た、拡散しとく",
+          "zh": "提醒！！图书馆打气筒坏了！！公告栏刚发的，帮忙扩散"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p3",
+        "time": "08:25",
+        "where": {
+          "en": "Thread: Cheapest bike fixes in town",
+          "ko": "스레드: 동네 제일 싼 자전거 수리",
+          "ja": "スレッド：街で一番安い自転車修理",
+          "zh": "帖子：全镇最便宜的修车"
+        },
+        "body": {
+          "en": "the OLD library pump only fit road-bike valves and drove me NUTS. Birch St shop = FREE tire checks. BEST deal around",
+          "ko": "도서관 옛날 펌프는 로드바이크 밸브만 맞아서 진짜 열받았음. 버치 스트리트 가게 타이어 점검 공짜!! 동네 최고 딜",
+          "ja": "図書館の前の空気入れ、ロードバイクのバルブしか合わなくてマジでイライラした。バーチ通りの店はタイヤ点検タダ！最強",
+          "zh": "图书馆旧打气筒只能打公路车气门，气死我了。桦树街车行免费查胎！附近最划算"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p4",
+        "time": "08:45",
+        "where": {
+          "en": "Thread: Out with the grandkids",
+          "ko": "스레드: 손주들과 나들이",
+          "ja": "スレッド：孫たちとお出かけ",
+          "zh": "帖子：带孙辈出门"
+        },
+        "body": {
+          "en": "Took the grandkids' bikes to the library stand. New pump since this morning, works a treat. In my day you had a hand pump and patience.",
+          "ko": "손주들 자전거 끌고 도서관 수리대 갔어요. 오늘 아침에 새 펌프로 바뀌었는데 아주 잘 돼요. 우리 땐 손펌프랑 인내심뿐이었죠.",
+          "ja": "孫たちの自転車を図書館のスタンドへ。今朝から新しい空気入れで、快調です。昔は手押しポンプと根気だけでしたよ。",
+          "zh": "带孙辈们的车去了图书馆修理架。今早换了新打气筒，好用得很。我们那会儿只有手动打气筒和耐心。"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "07:15",
+        "where": {
+          "en": "Thread: Quick questions",
+          "ko": "스레드: 간단 질문",
+          "ja": "スレッド：ちょっと質問",
+          "zh": "帖子：快问快答"
+        },
+        "body": {
+          "en": "is the library bike pump fixed yet?",
+          "ko": "도서관 자전거 펌프 고쳐짐?",
+          "ja": "図書館の空気入れもう直った？",
+          "zh": "图书馆打气筒修好了没？"
+        }
+      },
+      {
+        "id": "p6",
+        "time": "10:15",
+        "sourceId": "s2",
+        "where": {
+          "en": "Thread: Quick questions",
+          "ko": "스레드: 간단 질문",
+          "ja": "スレッド：ちょっと質問",
+          "zh": "帖子：快问快答"
+        },
+        "body": {
+          "en": "update: tire's pumped at the library stand, all good. thanks y'all",
+          "ko": "후기: 도서관 수리대에서 바람 넣었음, 잘 됨. 다들 고마움",
+          "ja": "報告：図書館スタンドで空気入れた、問題なし。みんなありがと",
+          "zh": "更新：在图书馆修理架打好气了，一切正常。谢谢大家"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "06:30",
+      "title": {
+        "en": "Library bike stand: pump out of order",
+        "ko": "도서관 자전거 수리대: 펌프 고장",
+        "ja": "図書館の自転車修理スタンド：空気入れ故障中",
+        "zh": "图书馆自行车修理架：打气筒故障"
+      },
+      "body": {
+        "en": "The pump at the library bike repair stand is out of order. A replacement is being installed today. The tools still work.",
+        "ko": "도서관 자전거 수리대의 펌프가 고장 났습니다. 오늘 새 펌프를 설치합니다. 공구는 그대로 사용할 수 있습니다.",
+        "ja": "図書館の自転車修理スタンドの空気入れが故障しています。本日交換します。工具はそのまま使えます。",
+        "zh": "图书馆自行车修理架的打气筒坏了，今天更换新的。工具仍可正常使用。"
+      }
+    },
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "07:45",
+      "title": {
+        "en": "Library bike stand: new pump in",
+        "ko": "도서관 자전거 수리대: 새 펌프 설치",
+        "ja": "図書館の自転車修理スタンド：新しい空気入れ設置",
+        "zh": "图书馆自行车修理架：新打气筒已装好"
+      },
+      "body": {
+        "en": "The new pump at the library bike repair stand is installed and working. It fits both valve types. Pump and tools are free to use, 7 AM to 9 PM.",
+        "ko": "도서관 자전거 수리대에 새 펌프를 설치했고 정상 작동합니다. 두 가지 밸브 모두 맞습니다. 펌프와 공구는 오전 7시~오후 9시 무료로 이용할 수 있습니다.",
+        "ja": "図書館の自転車修理スタンドに新しい空気入れを設置し、正常に使えます。どちらのバルブにも対応。空気入れと工具は7時〜21時、無料で使えます。",
+        "zh": "图书馆自行车修理架的新打气筒已装好，可正常使用，两种气门都适用。打气筒和工具每天7点至21点免费使用。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "10:00",
+      "title": {
+        "en": "Library bike stand: pump checked",
+        "ko": "도서관 자전거 수리대: 펌프 점검 완료",
+        "ja": "図書館の自転車修理スタンド：空気入れ点検済み",
+        "zh": "图书馆自行车修理架：打气筒已检查"
+      },
+      "body": {
+        "en": "After a comment said the new pump was broken, we checked it at 10 AM. It works normally and the hose is undamaged.",
+        "ko": "새 펌프가 고장 났다는 댓글이 있어 오전 10시에 점검했습니다. 정상 작동하며 호스도 손상이 없습니다.",
+        "ja": "新しい空気入れが壊れているというコメントを受け、10時に点検しました。正常に使え、ホースにも損傷はありません。",
+        "zh": "有评论说新打气筒坏了，我们于上午10点进行了检查。打气筒运行正常，气管也没有损坏。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c1",
+    "evidenceIds": [
+      "e1"
+    ],
+    "pattern": "edited-after-votes"
+  },
+  "decoys": [
+    {
+      "commentId": "c2",
+      "reason": "honest-mistake",
+      "consistentWith": "s0",
+      "note": {
+        "en": "night.owl shared the 06:30 out-of-order notice at 07:30. The new pump was only announced at 07:45, so they had no way to know: an honest mistake.",
+        "ko": "night.owl은 06:30 고장 공지를 07:30에 공유했어요. 새 펌프 소식은 07:45에야 나왔으니 알 수 없었죠. 정직한 실수예요.",
+        "ja": "night.owl が06:30の故障のお知らせを共有したのは07:30。新しい空気入れの告知は07:45なので、知りようがありませんでした。正直なミスです。",
+        "zh": "night.owl 在07:30转发了06:30的故障通知，新打气筒的消息07:45才发出，无从得知。这是无心之失。"
+      }
+    },
+    {
+      "commentId": "c3",
+      "reason": "guess",
+      "note": {
+        "en": "deal.hunter assumed the new pump had the same problem as the old one. Wrong, since it fits both valve types, but it was an assumption, not a lie.",
+        "ko": "deal.hunter는 새 펌프도 옛 펌프처럼 밸브가 안 맞을 거라고 짐작했어요. 두 밸브 모두 맞으니 틀렸지만, 거짓말이 아니라 넘겨짚기예요.",
+        "ja": "deal.hunter は新しい空気入れも古いのと同じだと思い込んだだけ。両方のバルブに対応しているので間違いですが、嘘ではなく早合点です。",
+        "zh": "deal.hunter 以为新打气筒和旧的一样挑气门。其实两种都适用，说错了，但这是想当然，不是说谎。"
+      }
+    },
+    {
+      "commentId": "c4",
+      "reason": "true-minority",
+      "note": {
+        "en": "old.timer was right: the new pump worked at half past eight. A quiet comment, but a true one.",
+        "ko": "old.timer 말이 맞아요. 8시 반에 새 펌프는 잘 됐어요. 조용한 댓글이지만 사실이에요.",
+        "ja": "old.timer は正しかった。8時半に新しい空気入れは使えていました。目立たないコメントですが、事実です。",
+        "zh": "old.timer 说得对：八点半新打气筒好好的。评论不起眼，但说的是真话。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At 08:10, street.watch wrote that they had just used the new pump and it worked. At 09:25 they rewrote the account of that same 08:10 test to say the hose was split. The edit history holds both versions of the same event. The later inspection confirms that the hose was undamaged.",
+    "ko": "street.watch는 08:10에 방금 새 펌프를 썼고 잘 작동했다고 썼습니다. 09:25에는 같은 08:10 사용을 두고 호스가 찢어져 있었다고 바꿨어요. 수정 기록에 한 번의 사용을 다르게 묘사한 두 문장이 남았습니다. 뒤이은 점검에서도 호스가 멀쩡한 것으로 확인됐습니다.",
+    "ja": "street.watchは8時10分、新しい空気入れを今使ったところ、問題なく使えたと書きました。9時25分、同じ8時10分の試用について、ホースが裂けていたと書き換えました。同じ出来事の二つの説明が編集履歴に残っています。その後の点検でもホースに傷は見つかりませんでした。",
+    "zh": "street.watch在08:10写道，自己刚用过新打气筒，运转正常。09:25，关于同一次08:10的试用，此人改口说软管裂了。编辑记录留下了对同一件事的两种说法。后续检查也证实软管完好。"
+  },
+  "timeline": [
+    "s0",
+    "c2",
+    "s1",
+    "e1",
+    "c3",
+    "c4",
+    "p1",
+    "c1",
+    "s2"
+  ],
+  "teaser": {
+    "en": "Next case at 00:00 UTC. Remember: votes show what's popular, not what's true.",
+    "ko": "다음 사건은 00:00 UTC. 추천 수는 인기를 보여 줄 뿐, 사실을 보여 주진 않아요.",
+    "ja": "次の事件は00:00 UTC。いいねの数は人気を示すだけで、真実は示しません。",
+    "zh": "下一案 00:00 UTC 上线。记住：赞数代表人气，不代表真相。"
+  }
+}

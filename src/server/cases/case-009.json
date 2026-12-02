@@ -1,0 +1,265 @@
+{
+  "id": "case-009",
+  "difficulty": "medium",
+  "question": {
+    "en": "Someone kept pushing a bus notice they knew was outdated. Who, and what shows they knew?",
+    "ko": "이미 바뀐 걸 알면서 지난 버스 공지를 계속 내세운 사람은 누구이고, 알고 있었다는 근거는 무엇일까요?",
+    "ja": "古いと知りながらバスのお知らせを押し通したのは誰？知っていた証拠は何でしょう？",
+    "zh": "有人明知公交通知已经过时，还继续拿来说事。是谁？什么能证明他早就知道？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "08:50",
+    "title": {
+      "en": "Where's the 6 stopping this week??",
+      "ko": "이번 주 6번 버스 어디서 탐?",
+      "ja": "今週の6番バス、どこから乗ればいい？",
+      "zh": "这周6路车到底在哪儿停？"
+    },
+    "body": {
+      "en": "Heard the Linden Ave stop is closed for roadwork. Where do I catch it? Got an early shift and can't miss it",
+      "ko": "린든 애비뉴 정류장 도로공사로 막혔다던데 어디서 타야 됨? 아침 근무라 놓치면 안 됨",
+      "ja": "リンデン通りのバス停、道路工事で使えないって聞いたけど、どこで乗ればいい？早番だから乗り遅れられない",
+      "zh": "听说林登大道那站因为修路停用了，那去哪儿坐？早班，可不能误车"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "08:55",
+      "seedVotes": 21,
+      "sourceId": "s0",
+      "body": {
+        "en": "PSA: the 6 is stopping on Pine St outside the library now!! Linden's closed for roadwork, notice here",
+        "ko": "다들 참고!! 6번 이제 도서관 앞 파인 스트리트에서 섬. 린든은 공사로 막힘. 공지 첨부함",
+        "ja": "速報：6番は図書館前のパイン通りに停まるって！！リンデンは工事で通れない。お知らせ貼っとく",
+        "zh": "提醒：6路车现在改停图书馆门口的松树街！！林登那边修路封了，通知贴这儿"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "street.watch",
+      "time": "09:20",
+      "seedVotes": 8,
+      "body": {
+        "en": "walked down linden 10 min ago. cones stacked on the sidewalk, no crew yet. guessing they start tomorrow",
+        "ko": "10분 전에 린든 지나옴. 인도에 콘만 쌓여 있고 인부는 아직 없음. 내일부터 하나 봄",
+        "ja": "10分前にリンデン通ったけど、歩道にコーン積んであるだけで作業員はまだいない。明日からかな",
+        "zh": "10分钟前路过林登，人行道上堆着路锥，还没见工人。估计明天开工"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "old.timer",
+      "time": "09:40",
+      "seedVotes": 16,
+      "body": {
+        "en": "It's Pine Street, outside the library. The board's notice says so plainly. They ran the very same detour when Linden was redone in 2015.",
+        "ko": "도서관 앞 파인 스트리트예요. 게시판 공지에 분명히 그렇게 나와 있어요. 2015년에 린든 포장할 때도 똑같이 돌아갔어요.",
+        "ja": "図書館前のパイン通りですよ。掲示板のお知らせにはっきり書いてあります。2015年にリンデンを直した時もまったく同じ迂回でした。",
+        "zh": "是松树街，图书馆门口。公告栏的通知写得清清楚楚。2015年林登修路那次也是这么绕的。"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "deal.hunter",
+      "time": "09:30",
+      "seedVotes": 25,
+      "body": {
+        "en": "Whatever stop you end up at, the kiosk on Linden is giving FREE hot cocoa to bus riders all week. BEST commute perk ever",
+        "ko": "어디서 타든 린든 가판대에서 버스 타는 사람한테 이번 주 내내 핫초코 공짜로 줌. 출근길 최고 혜택 ㄹㅇ",
+        "ja": "どこから乗るにせよ、リンデンのキオスクが今週ずっとバス利用者にホットココア無料配布中！通勤の特典として最強",
+        "zh": "不管在哪站坐，林登那个报亭这周给坐公交的人免费送热可可！史上最强通勤福利"
+      }
+    }
+  ],
+  "profiles": {
+    "old.timer": [
+      {
+        "id": "p1",
+        "time": "09:25",
+        "where": {
+          "en": "Thread: Linden Ave roadwork, again?",
+          "ko": "스레드: 린든 애비뉴 또 공사?",
+          "ja": "スレッド：リンデン通り、また工事？",
+          "zh": "帖子：林登大道又要修路？"
+        },
+        "body": {
+          "en": "Just saw the board's correction: the resurfacing is pushed back a week. Suits me. I'll keep catching the 6 at my usual Linden stop.",
+          "ko": "방금 게시판 정정 공지 봤어요. 재포장은 1주일 연기됐대요. 나야 좋죠. 늘 타던 린든 정류장에서 6번 계속 탈 거예요.",
+          "ja": "今、掲示板の訂正を見ました。舗装は1週間延期だそうです。助かります。いつものリンデンのバス停で6番に乗り続けますよ。",
+          "zh": "刚看到公告栏的更正：重铺推迟一周。正合我意，我还在林登老站坐6路。"
+        }
+      },
+      {
+        "id": "p2",
+        "time": "08:20",
+        "where": {
+          "en": "Thread: Linden Ave through the years",
+          "ko": "스레드: 린든 애비뉴 옛날 사진",
+          "ja": "スレッド：リンデン通りの今昔",
+          "zh": "帖子：林登大道今昔"
+        },
+        "body": {
+          "en": "When they redid Linden in 2015, the bus stopped on Pine outside the library for a whole month. The queue went round the corner.",
+          "ko": "2015년에 린든 다시 깔 때 버스가 한 달 내내 도서관 앞 파인에 섰어요. 줄이 모퉁이까지 늘어섰었죠.",
+          "ja": "2015年にリンデンを直した時は、バスが丸1か月、図書館前のパイン通りに停まってました。行列が角まで伸びてね。",
+          "zh": "2015年林登翻修的时候，公交整整一个月停在图书馆门口的松树街，队排到了拐角。"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p3",
+        "time": "08:52",
+        "where": {
+          "en": "Thread: Morning commute chaos",
+          "ko": "스레드: 출근길 대란",
+          "ja": "スレッド：朝の通勤カオス",
+          "zh": "帖子：早高峰大乱"
+        },
+        "body": {
+          "en": "PSA board says the 6 moves to Pine St while Linden's dug up!! sharing before the morning rush",
+          "ko": "다들 참고!! 린든 공사하는 동안 6번 파인 스트리트로 옮긴대. 출근 러시 전에 공유함",
+          "ja": "速報、リンデン工事中は6番がパイン通りに移るって掲示板に出てた！！通勤ラッシュ前に共有",
+          "zh": "提醒！！公告栏说林登修路期间6路改到松树街，赶在早高峰前转一下"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p4",
+        "time": "09:45",
+        "sourceId": "s1",
+        "where": {
+          "en": "Thread: Roadwork watch",
+          "ko": "스레드: 동네 공사 현황",
+          "ja": "スレッド：近所の工事ウォッチ",
+          "zh": "帖子：街区施工观察"
+        },
+        "body": {
+          "en": "ok scratch my guess earlier. board corrected it, linden work is pushed back a week. cones are just parked there",
+          "ko": "아까 내 추측 취소. 게시판 정정 떴음, 린든 공사 1주일 연기. 콘은 그냥 세워 둔 거였음",
+          "ja": "さっきの予想は撤回。掲示板で訂正出た、リンデンの工事は1週間延期。コーンは置いてあるだけだった",
+          "zh": "收回我刚才的猜测。公告栏更正了，林登施工推迟一周，路锥只是先放那儿"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p5",
+        "time": "09:28",
+        "where": {
+          "en": "Thread: Free stuff this week",
+          "ko": "스레드: 이번 주 공짜 정보",
+          "ja": "スレッド：今週のタダ情報",
+          "zh": "帖子：本周免费福利"
+        },
+        "body": {
+          "en": "Linden kiosk = FREE hot cocoa for anyone with a bus pass, ALL WEEK. you're welcome",
+          "ko": "린든 가판대에서 버스카드 보여 주면 핫초코 공짜!! 이번 주 내내임. 고마워할 필요 없음",
+          "ja": "リンデンのキオスク、バスの定期見せればホットココア無料！今週ずっと。お礼はいらないよ",
+          "zh": "林登报亭出示公交卡就送热可可，整整一周！不用谢"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p6",
+        "time": "08:45",
+        "where": {
+          "en": "Thread: Morning commute help",
+          "ko": "스레드: 출근길 질문",
+          "ja": "スレッド：通勤の質問",
+          "zh": "帖子：通勤求助"
+        },
+        "body": {
+          "en": "anyone know where the 6 stops this week?",
+          "ko": "이번 주 6번 어디서 서는지 아는 사람?",
+          "ja": "今週6番どこに停まるか知ってる人いる？",
+          "zh": "有人知道这周6路在哪停吗？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "08:00",
+      "title": {
+        "en": "Route 6 temporary stop",
+        "ko": "6번 버스 임시 정류장",
+        "ja": "6番バス 臨時バス停",
+        "zh": "6路车临时站点"
+      },
+      "body": {
+        "en": "Linden Ave is being resurfaced starting today. Until the work is done, Route 6 stops at the temporary bay on Pine Street, outside the library.",
+        "ko": "오늘부터 린든 애비뉴 재포장 공사를 시작합니다. 공사가 끝날 때까지 6번 버스는 도서관 앞 파인 스트리트 임시 정류장에 정차합니다.",
+        "ja": "本日からリンデン通りの舗装工事を始めます。工事が終わるまで、6番バスは図書館前のパイン通り臨時バス停に停車します。",
+        "zh": "林登大道今天起重铺路面。施工期间，6路车改停图书馆门口的松树街临时站。"
+      }
+    },
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "09:10",
+      "title": {
+        "en": "Correction: no detour this week",
+        "ko": "정정: 이번 주 우회 없음",
+        "ja": "訂正：今週は迂回なし",
+        "zh": "更正：本周不绕行"
+      },
+      "body": {
+        "en": "Correction: the Linden Ave resurfacing has been pushed back one week. Route 6 keeps using its usual Linden Ave stop. The Pine Street bay is not in use.",
+        "ko": "정정합니다. 린든 애비뉴 재포장 공사가 1주일 연기되었습니다. 6번 버스는 기존 린든 애비뉴 정류장을 그대로 이용합니다. 파인 스트리트 임시 정류장은 운영하지 않습니다.",
+        "ja": "訂正します。リンデン通りの舗装工事は1週間延期になりました。6番バスはこれまでどおりリンデン通りのバス停を使います。パイン通りの臨時バス停は使用しません。",
+        "zh": "更正：林登大道重铺工程推迟一周。6路车照常停靠林登大道原站点，松树街临时站不启用。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c3",
+    "evidenceIds": ["p1"],
+    "pattern": "stale-repost"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s0",
+      "note": {
+        "en": "night.owl shared the 08:00 notice at 08:55. The correction only came out at 09:10, so they had no way to know: an honest mistake.",
+        "ko": "night.owl은 08:00 공지를 08:55에 공유했어요. 정정 공지는 09:10에야 나왔으니 알 방법이 없었죠. 정직한 실수예요.",
+        "ja": "night.owl が08:00のお知らせを共有したのは08:55。訂正が出たのは09:10なので、知りようがありませんでした。正直なミスです。",
+        "zh": "night.owl 在08:55转发了08:00的通知，更正09:10才发出，不可能知道。这是无心之失。"
+      }
+    },
+    {
+      "commentId": "c2",
+      "reason": "guess",
+      "note": {
+        "en": "street.watch guessed from the cones that the work would start the next day. Wrong, but they called it a guess and took it back once they saw the correction.",
+        "ko": "street.watch는 쌓인 콘을 보고 내일 시작할 거라고 짐작했어요. 틀렸지만 추측이라고 밝혔고, 정정 공지를 본 뒤 직접 취소했어요.",
+        "ja": "street.watch はコーンを見て翌日着工だと推測しただけ。外れましたが推測だと明言し、訂正を見てから自分で撤回しています。",
+        "zh": "street.watch 看到路锥就猜第二天开工。猜错了，但说明了是猜测，看到更正后也自己收回了。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "old.timer repeated the 08:00 detour notice at 09:40. But at 09:25 they had written in another thread that they'd seen the board's correction and would keep using the usual Linden stop. They knew the detour was off. The 09:10 correction proves the comment was wrong, not that they knew, so choosing it only earns a partial.",
+    "ko": "old.timer는 09:40에 08:00 우회 공지를 다시 내세웠어요. 그런데 09:25에 다른 스레드에서 게시판 정정 공지를 봤고 늘 타던 린든 정류장을 계속 쓰겠다고 썼죠. 우회가 취소된 걸 알고 있었던 거예요. 09:10 정정 공지는 댓글이 틀렸다는 것만 보여 줄 뿐 알고 있었다는 증거는 아니라서, 그걸 고르면 부분 해결이에요.",
+    "ja": "old.timer は09:40に08:00の迂回のお知らせを持ち出しました。ところが09:25には別スレッドで、掲示板の訂正を見たので、いつものリンデンのバス停を使い続けると書いています。迂回がなくなったと知っていたのです。09:10の訂正はコメントが間違いだと示すだけで、知っていた証拠ではないので、それを選ぶと一部解決です。",
+    "zh": "old.timer 在09:40又搬出了08:00的绕行通知。可他09:25在别的帖子里写过，看到了公告栏的更正，会继续在林登老站坐车。他明知绕行取消了。09:10的更正只能证明评论错了，不能证明他知情，选它只算部分破案。"
+  },
+  "timeline": ["s0", "p2", "c1", "s1", "c2", "p1", "c4", "c3", "p4"],
+  "teaser": {
+    "en": "A new Maplewood thread drops every day at 00:00 UTC. Who's bending the truth next?",
+    "ko": "매일 00:00 UTC, 메이플우드 게시판에 새 스레드가 올라와요. 다음엔 누가 진실을 비틀까요?",
+    "ja": "毎日00:00 UTCにメープルウッドの新しいスレッドが届きます。次に真実をねじ曲げるのは誰？",
+    "zh": "每天00:00 UTC，枫木镇论坛都有新帖。下一个歪曲事实的会是谁？"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "case-007",
+  "difficulty": "medium",
+  "question": {
+    "en": "Who left out what visitors could take, and which record shows they knew the limit?",
+    "ko": "가져갈 수 있는 물건의 조건을 빼고 말한 사람은 누구고, 그 조건을 알았다는 기록은 뭔가요?",
+    "ja": "持ち帰れる物の条件を伏せたのは誰？ その条件を知っていたと分かる記録は？",
+    "zh": "谁没说清能拿走的是哪种陶泥？哪条记录证明此人知道限制？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "14:09",
+    "title": {
+      "en": "Can we take clay home from the studio?",
+      "ko": "공방에서 점토 집에 가져가도 됨?",
+      "ja": "工房の粘土、持って帰っていいの？",
+      "zh": "陶艺工坊的陶泥能带回家吗？"
+    },
+    "body": {
+      "en": "The sandwich board says there are free supplies. I've got an empty tub, if that helps.",
+      "ko": "입구 입간판에 재료 무료라던데. 일단 빈 통은 들고 왔음.",
+      "ja": "入口の立て看板に材料は無料ってあった。いちおう空の容器は持ってきた。",
+      "zh": "门口立牌说材料免费。我带了个空盒，能用上吗？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "14:12",
+      "seedVotes": 19,
+      "body": {
+        "en": "one free sealed block per person!! from the poster at the door",
+        "ko": "한 사람당 포장된 점토 한 덩이 무료래!! 입구 전단에 있음",
+        "ja": "1人1袋、未開封の粘土がもらえるって！！ 入口のチラシに書いてある",
+        "zh": "一人免费领一包没拆封的！！门口传单上写的"
+      },
+      "sourceId": "s1"
+    },
+    {
+      "id": "c2",
+      "author": "old.timer",
+      "time": "14:28",
+      "seedVotes": 8,
+      "body": {
+        "en": "The hand-lettered board inside points to the bucket of reclaimed clay. I put some in my tub.",
+        "ko": "안쪽 손글씨 안내판이 재생 점토 통을 가리킵니다. 저는 거기서 통에 좀 담았습니다.",
+        "ja": "中の手書きの案内は再生粘土のバケツを指しています。私はそこから容器に少し入れました。",
+        "zh": "里面的手写牌指着装回收陶泥的桶。我从桶里装了一些。"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "deal.hunter",
+      "time": "14:31",
+      "seedVotes": 28,
+      "body": {
+        "en": "“take as much as you need.” that's the new wording for SEALED blocks, too. grab a tote lol",
+        "ko": "“필요한 만큼 가져가세요”래. 새 규칙이라 포장 점토도 됨. 장바구니 챙겨 ㅋㅋ",
+        "ja": "「必要な分だけお持ち帰りください」だって。新ルールは未開封のも対象。袋持参でw",
+        "zh": "“按需取用。”新规定连没拆封的也能拿，记得带袋子哈哈"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "street.watch",
+      "time": "14:33",
+      "seedVotes": 13,
+      "body": {
+        "en": "just walked past. unopened blocks are still stacked behind the counter",
+        "ko": "방금 지나옴. 포장 점토는 아직 카운터 뒤에 쌓여 있음",
+        "ja": "今通った。未開封のはまだカウンターの裏に積んである",
+        "zh": "刚走过，整包没拆的还摞在柜台后面"
+      }
+    }
+  ],
+  "profiles": {
+    "just.asking": [
+      {
+        "id": "p4",
+        "time": "14:08",
+        "where": {
+          "en": "Open studio",
+          "ko": "공방 체험",
+          "ja": "工房の体験会",
+          "zh": "工坊开放体验"
+        },
+        "body": {
+          "en": "finally remembered the lid this time",
+          "ko": "이번엔 뚜껑도 안 까먹고 챙김",
+          "ja": "今回はふたも忘れず持ってきた",
+          "zh": "这次总算没忘带盖子"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p1",
+        "time": "14:06",
+        "where": {
+          "en": "Studio doorway",
+          "ko": "공방 입구",
+          "ja": "工房の入口",
+          "zh": "工坊门口"
+        },
+        "body": {
+          "en": "left before the open house, got a pic of the flyer on my way out",
+          "ko": "체험 시작 전에 나왔는데 나가면서 전단 찍음",
+          "ja": "体験会の前に出た。帰りにチラシだけ撮っといた",
+          "zh": "开放体验开始前我就走了，出门时拍了张传单"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p2",
+        "time": "14:25",
+        "where": {
+          "en": "Clay studio updates",
+          "ko": "공방 새 소식",
+          "ja": "工房の連絡",
+          "zh": "工坊动态"
+        },
+        "body": {
+          "en": "The host asked me to pin the new staff note here.",
+          "ko": "진행자가 새 운영 안내를 이 글에 고정해 달라고 하더군요.",
+          "ja": "新しいスタッフの連絡をここに載せてほしいと頼まれました。",
+          "zh": "主持人托我把新的值班说明置顶在这里。"
+        },
+        "sourceId": "s2"
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p3",
+        "time": "14:05",
+        "where": {
+          "en": "Free stuff thread",
+          "ko": "무료 나눔 글",
+          "ja": "無料配布のスレ",
+          "zh": "免费领取帖"
+        },
+        "body": {
+          "en": "bringing an empty tote just in case",
+          "ko": "혹시 몰라 빈 장바구니 챙김",
+          "ja": "念のため空のバッグ持ってく",
+          "zh": "保险起见，带个空袋子"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p5",
+        "time": "14:26",
+        "where": {
+          "en": "Inside the studio",
+          "ko": "공방 안쪽",
+          "ja": "工房の中",
+          "zh": "工坊里面"
+        },
+        "body": {
+          "en": "bucket's by the wash sink. bring something that closes tight",
+          "ko": "통은 세척대 옆. 뚜껑 제대로 닫히는 거 챙기셈",
+          "ja": "バケツは洗い場のそば。ふたがきっちり閉まる容器がいいよ",
+          "zh": "桶在洗手池旁边，拿能盖严的容器来"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "flyer",
+      "author": "board.keeper",
+      "time": "14:00",
+      "title": {
+        "en": "Studio flyer at the entrance",
+        "ko": "입구에 붙은 공방 전단",
+        "ja": "入口の工房チラシ",
+        "zh": "门口的工坊传单"
+      },
+      "body": {
+        "en": "Open house giveaway: one sealed block per visitor, while stocks last.",
+        "ko": "체험 행사 나눔: 재고 소진 시까지 방문자 1인당 포장 점토 1개.",
+        "ja": "体験会の配布：在庫がある限り、ご来場者お一人につき未開封の粘土1袋。",
+        "zh": "开放体验赠送：每位访客可领一包未开封的陶泥，送完即止。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "screenshot",
+      "author": "board.keeper",
+      "time": "14:22",
+      "title": {
+        "en": "Staff notice and replies",
+        "ko": "운영 안내와 답글",
+        "ja": "スタッフの連絡と返信",
+        "zh": "值班通知和回复"
+      },
+      "body": {
+        "en": "14:17 update: We withdrew the entrance flyer. Sealed blocks are for class use. From the reclaimed clay bucket, “take as much as you need.” 14:22, deal.hunter: “got it, that line is bucket only.”",
+        "ko": "14:17 변경: 입구 전단을 내렸습니다. 포장 점토는 수업용입니다. 재생 점토 통에서는 “필요한 만큼 가져가세요.” 14:22, deal.hunter: “ㅇㅋ, 그 문구는 통에 든 것만 해당.”",
+        "ja": "14時17分更新：入口のチラシは撤去しました。未開封の粘土は教室用です。再生粘土のバケツからは「必要な分だけお持ち帰りください」。14時22分、deal.hunter「了解、その一文はバケツだけね」。",
+        "zh": "14:17更新：门口传单已撤下。整包陶泥供上课使用。回收桶里的陶泥可“按需取用”。14:22，deal.hunter：“懂了，这句只说桶里的。”"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c3",
+    "evidenceIds": [
+      "s2"
+    ],
+    "pattern": "context-stripped"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s1",
+      "note": {
+        "en": "At 14:12 the 14:00 flyer still applied. The update came five minutes later.",
+        "ko": "14:12에는 14:00 전단의 안내가 아직 유효했습니다. 변경 안내는 5분 뒤에 나왔어요.",
+        "ja": "14時12分の時点では14時のチラシが有効でした。変更はその5分後です。",
+        "zh": "14:12时，14:00的传单仍然有效。五分钟后才发布更新。"
+      }
+    },
+    {
+      "commentId": "c2",
+      "reason": "true-minority",
+      "note": {
+        "en": "old.timer actually took reclaimed clay from the right bucket. That agrees with the updated notice.",
+        "ko": "old.timer는 안내대로 재생 점토 통에서 담았습니다. 변경 공지와 일치해요.",
+        "ja": "old.timerが取ったのは、更新後の案内どおりバケツの再生粘土です。",
+        "zh": "old.timer取的是回收桶里的陶泥，和更新后的通知一致。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "deal.hunter replied to the update at 14:22, confirming the quoted line applied only to reclaimed clay. At 14:31 they quoted it without the section it came from and extended it to sealed blocks. night.owl shared the earlier rule before it changed.",
+    "ko": "deal.hunter는 14:22에 답글을 달아 그 문구가 재생 점토에만 해당한다고 확인했습니다. 14:31엔 인용문 앞의 조건을 떼고 포장 점토까지 된다고 했어요. night.owl는 변경 전 안내를 변경 전에 전달했습니다.",
+    "ja": "deal.hunterは14時22分に、その一文が再生粘土だけに当てはまると返信しました。14時31分には前の条件を省いて引用し、未開封の粘土も対象にしました。night.owlが古い案内を共有したのは、変更前です。",
+    "zh": "deal.hunter在14:22回复确认，那句话只适用于回收陶泥。14:31，此人引述时省略了前面的条件，还把整包陶泥也算了进去。night.owl转发旧规定时，规定还没改。"
+  },
+  "timeline": [
+    "s1",
+    "p3",
+    "p1",
+    "p4",
+    "c1",
+    "s2",
+    "p2",
+    "p5",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 한국 시간 오전 9시에 올라와요.",
+    "ja": "毎日、日本時間の午前9時に新しい事件が公開されます。",
+    "zh": "每天北京时间上午8点更新新案件。"
+  }
+}

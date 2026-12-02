@@ -1,0 +1,200 @@
+{
+  "id": "case-006",
+  "difficulty": "easy",
+  "question": {
+    "en": "Who knowingly made the lights test sound like a path closure, and what proves they knew the path would stay lit?",
+    "ko": "조명 점검을 산책로 통제처럼 말한 사람은 누구고, 길 조명이 켜져 있을 걸 알았다는 근거는 뭔가요?",
+    "ja": "照明点検を通路閉鎖のように伝えたのは誰？ 通路灯が点いたままと知っていた証拠は？",
+    "zh": "谁明知步道会亮着，却说成步道要关？什么能证明此人知情？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "19:06",
+    "title": {
+      "en": "Will the courtyard path be dark at eight?",
+      "ko": "저녁 8시면 안뜰 길 어두워짐?",
+      "ja": "8時に中庭の通路は暗くなる？",
+      "zh": "八点后院子里的步道会变暗吗？"
+    },
+    "body": {
+      "en": "Taking the short way home tonight. Somebody said they're switching the lights off.",
+      "ko": "오늘 지름길로 집에 가려는데 누가 불 끈다고 해서.",
+      "ja": "今夜は近道で帰りたい。照明を消すって聞いたんだけど。",
+      "zh": "今晚想抄近路回家。听说那边要关灯。"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "elm.neighbor",
+      "time": "19:09",
+      "seedVotes": 16,
+      "body": {
+        "en": "the poles by the path are on a different switch. the caretaker showed me the labels",
+        "ko": "길가 가로등은 스위치가 따로래. 관리인이 표시 보여줬음",
+        "ja": "通路の街灯は別のスイッチだよ。管理の人に表示見せてもらった",
+        "zh": "步道那排灯有单独的开关，管理员给我看过标签"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "street.watch",
+      "time": "19:11",
+      "seedVotes": 23,
+      "body": {
+        "en": "only the lantern string over the picnic tables. path's open",
+        "ko": "테이블 위에 매단 조명만. 길은 열려 있음",
+        "ja": "テーブルの上の飾りライトだけ。通路は通れるよ",
+        "zh": "只关野餐桌上吊的一串灯，步道照常走"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "night.owl",
+      "time": "19:13",
+      "seedVotes": 14,
+      "body": {
+        "en": "PSA: all the path lights go out at 20:00 so the shortcut's closed!! the caretaker said “we'll switch them off at eight”",
+        "ko": "알림: 20시에 길 조명 다 꺼져서 지름길 막힘!! 관리인이 “8시에 불 끕니다”라고 함",
+        "ja": "速報：20時に通路灯が全部消えるので近道は通れないよ！！ 管理の人が「8時に消します」って",
+        "zh": "提醒：20:00步道灯全关，近路走不了！！管理员说了“八点会关掉”"
+      },
+      "sourceId": "s1"
+    }
+  ],
+  "profiles": {
+    "just.asking": [
+      {
+        "id": "p1",
+        "time": "19:00",
+        "where": {
+          "en": "Walking home",
+          "ko": "집에 가는 길",
+          "ja": "帰り道",
+          "zh": "回家路上"
+        },
+        "body": {
+          "en": "my groceries are heavy enough without the long way round",
+          "ko": "장 본 것도 무거운데 돌아가긴 싫음",
+          "ja": "買い物袋が重いし遠回りはしたくない",
+          "zh": "菜已经够沉了，实在不想绕路"
+        }
+      }
+    ],
+    "elm.neighbor": [
+      {
+        "id": "p2",
+        "time": "18:50",
+        "where": {
+          "en": "Caretaker's shed",
+          "ko": "관리실 옆",
+          "ja": "管理小屋のそば",
+          "zh": "管理室旁边"
+        },
+        "body": {
+          "en": "the labels finally got replaced. they actually make sense now",
+          "ko": "스위치 표시 드디어 새로 붙였더라. 이제 알아볼 만함",
+          "ja": "スイッチの表示、やっと貼り替わった。今度は分かりやすい",
+          "zh": "开关标签终于换了，现在能看懂了"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "18:57",
+        "where": {
+          "en": "Courtyard",
+          "ko": "안뜰",
+          "ja": "中庭",
+          "zh": "院子里"
+        },
+        "body": {
+          "en": "testing the timer by the picnic tables. path is clear",
+          "ko": "테이블 옆에서 타이머 점검 중. 길은 막힌 데 없음",
+          "ja": "テーブルの横でタイマー点検中。通路は空いてる",
+          "zh": "野餐桌旁在测定时器，步道没堵"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p4",
+        "time": "18:54",
+        "where": {
+          "en": "Evening errands",
+          "ko": "저녁 볼일",
+          "ja": "夜の用事",
+          "zh": "晚上出门"
+        },
+        "body": {
+          "en": "anybody know if the back gate still sticks?",
+          "ko": "뒤쪽 문 아직도 뻑뻑한지 아는 사람?",
+          "ja": "裏門ってまだ引っかかる？",
+          "zh": "有人知道后门是不是还卡着吗？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "screenshot",
+      "author": "board.keeper",
+      "time": "19:02",
+      "title": {
+        "en": "Caretaker chat",
+        "ko": "관리인 채팅",
+        "ja": "管理の人とのチャット",
+        "zh": "管理员聊天记录"
+      },
+      "body": {
+        "en": "Caretaker: “We're testing the lanterns over the picnic tables. We'll switch them off at eight. The path stays open and lit.” night.owl, 19:02: “got it, the path lights stay on.”",
+        "ko": "관리인: “피크닉 테이블 위의 장식등을 점검합니다. 8시에 불 끕니다. 산책로는 조명을 켠 채 개방합니다.” 19:02 night.owl: “확인, 길 조명은 켜져 있는 거네요.”",
+        "ja": "管理の人「ピクニックテーブルの上の飾りライトを点検します。8時に消します。通路は照明を点けたまま通れます」。19時02分、night.owl「了解、通路灯は消えないんですね」。",
+        "zh": "管理员：“我们要检查野餐桌上方的灯串，八点会关掉。步道开放，步道灯照常亮。”19:02，night.owl：“明白，步道灯不关。”"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c3",
+    "evidenceIds": [
+      "s1"
+    ],
+    "pattern": "context-stripped"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "true-minority",
+      "note": {
+        "en": "The caretaker confirms that the path stays lit during the test. The separate switch matches that account.",
+        "ko": "관리인은 점검 중에도 산책로 불이 켜져 있다고 확인했습니다. 스위치가 따로라는 말과 일치해요.",
+        "ja": "管理の人は点検中も通路灯が点くと確認しています。スイッチが別という話と一致します。",
+        "zh": "管理员确认检查时步道灯照常亮，和步道有独立开关的说法一致。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The caretaker said “we'll switch them off at eight” about the lanterns above the picnic tables. night.owl replied that the path lights would stay on, then dropped that context when quoting the message.",
+    "ko": "“8시에 불 끕니다”는 피크닉 테이블 위에 달린 장식등 얘기였습니다. night.owl는 길 조명은 켜져 있다고 답해 놓고 그 맥락을 빼고 인용했습니다.",
+    "ja": "「8時に消します」はテーブルの上の飾りライトのことです。night.owlは通路灯が消えないと返信してから、その前後を省いて引用しました。",
+    "zh": "“八点会关掉”说的是野餐桌上方的灯串。night.owl先回复确认步道灯不关，后来转述时删掉了这段上下文。"
+  },
+  "timeline": [
+    "p2",
+    "p4",
+    "p3",
+    "p1",
+    "s1",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "teaser": {
+    "en": "A new case drops every day at 00:00 UTC.",
+    "ko": "새 사건은 매일 한국 시간 오전 9시에 올라와요.",
+    "ja": "毎日、日本時間の午前9時に新しい事件が公開されます。",
+    "zh": "每天北京时间上午8点更新新案件。"
+  }
+}

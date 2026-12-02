@@ -1,0 +1,185 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --sunken: #eaedef;
+  --ink: #0f1a1c;
+  --muted: #576f76;
+  --line: #dfe5e8;
+  --accent: #d93900;
+  --accent-ink: #ffffff;
+  --brand: #d93900;
+  --brand-hover: #b83000;
+  --brand-ink: #ffffff;
+  --down: #6a5cff;
+  --mod: #0b7a26;
+  --mod-bg: #e8f5eb;
+  --mod-line: #b9dfc3;
+  --pin: #9a6412;
+  --pin-bg: #fbf0d6;
+  --pin-line: #e8c77d;
+  --yes: #0f7a3d;
+  --yes-bg: #e2f4e8;
+  --no: #c4122f;
+  --no-bg: #fde8eb;
+  --heart: #c81e6a;
+  --heart-bg: #fbe4ef;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #0e1113;
+    --surface: #0e1113;
+    --sunken: #222a2e;
+    --ink: #eef1f3;
+    --muted: #8ba2ad;
+    --line: #2a3236;
+    --accent: #ff6a33;
+    --accent-ink: #1a0800;
+    --brand: #d93900;
+    --brand-hover: #b83000;
+    --brand-ink: #ffffff;
+    --down: #8f85ff;
+    --mod: #5bd07a;
+    --mod-bg: #10241a;
+    --mod-line: #1f4a2d;
+    --pin: #e9b95a;
+    --pin-bg: #2a2416;
+    --pin-line: #6b5426;
+    --yes: #5fd98f;
+    --yes-bg: #10291b;
+    --no: #ff8a9b;
+    --no-bg: #3a1720;
+    --heart: #ff8cc0;
+    --heart-bg: #3a1a2b;
+  }
+}
+
+/* Explicit theme, used by the local preview to check both themes. */
+:root[data-theme='dark'] {
+  --paper: #0e1113;
+  --surface: #0e1113;
+  --sunken: #222a2e;
+  --ink: #eef1f3;
+  --muted: #8ba2ad;
+  --line: #2a3236;
+  --accent: #ff6a33;
+  --accent-ink: #1a0800;
+  --brand: #d93900;
+  --brand-hover: #b83000;
+  --brand-ink: #ffffff;
+  --down: #8f85ff;
+  --mod: #5bd07a;
+  --mod-bg: #10241a;
+  --mod-line: #1f4a2d;
+  --pin: #e9b95a;
+  --pin-bg: #2a2416;
+  --pin-line: #6b5426;
+  --yes: #5fd98f;
+  --yes-bg: #10291b;
+  --no: #ff8a9b;
+  --no-bg: #3a1720;
+  --heart: #ff8cc0;
+  --heart-bg: #3a1a2b;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-ink: var(--brand-ink);
+  --color-down: var(--down);
+  --color-mod: var(--mod);
+  --color-mod-bg: var(--mod-bg);
+  --color-mod-line: var(--mod-line);
+  --color-pin: var(--pin);
+  --color-pin-bg: var(--pin-bg);
+  --color-pin-line: var(--pin-line);
+  --color-yes: var(--yes);
+  --color-yes-bg: var(--yes-bg);
+  --color-no: var(--no);
+  --color-no-bg: var(--no-bg);
+  --color-heart: var(--heart);
+  --color-heart-bg: var(--heart-bg);
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Apple SD Gothic Neo',
+    'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+html {
+  /* Keep focused or scrolled-to items clear of the sticky header and the fixed submit bar. */
+  scroll-padding-top: 4.5rem;
+  scroll-padding-bottom: 6.5rem;
+}
+
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+/* Korean wraps at word boundaries, not between syllables. */
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* Japanese breaks between phrases where the browser supports it (Chromium). */
+:lang(ja) {
+  word-break: auto-phrase;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 260ms ease-out both;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Avatar colors come from a per-name hue; lightness follows the theme. */
+.avatar {
+  background: hsl(var(--hue) 55% 88%);
+  color: hsl(var(--hue) 45% 28%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .avatar {
+    background: hsl(var(--hue) 30% 26%);
+    color: hsl(var(--hue) 60% 82%);
+  }
+}
+
+:root[data-theme='dark'] .avatar {
+  background: hsl(var(--hue) 30% 26%);
+  color: hsl(var(--hue) 60% 82%);
+}

@@ -1,0 +1,261 @@
+{
+  "id": "case-014",
+  "difficulty": "easy",
+  "question": {
+    "en": "Someone shared a cut-down version of the open rehearsal notice. Who, and what shows what was cut?",
+    "ko": "공개 리허설 공지를 잘라서 올린 사람은 누구이고, 무엇이 잘린 부분을 보여 줄까요?",
+    "ja": "公開リハーサルのお知らせを切り取って共有したのは誰？切られた部分を示すものは何でしょう？",
+    "zh": "有人把公开排练的通知截掉一部分再发出来。是谁？什么能看出被截掉了什么？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "13:00",
+    "title": {
+      "en": "Open rehearsal: do I need cash?",
+      "ko": "공개 리허설 현금 필요함?",
+      "ja": "公開リハーサル、現金いる？",
+      "zh": "公开排练要带现金吗？"
+    },
+    "body": {
+      "en": "Thinking of bringing the whole family, six of us. Is it actually free or should I hit the ATM first?",
+      "ko": "가족 전부 데려갈까 하는데 6명임. 진짜 무료임? 아님 ATM 먼저 들러야 됨?",
+      "ja": "家族全員で行こうかと思ってる、6人。本当に無料？それとも先にATM寄ってくべき？",
+      "zh": "想带全家去，一共6个人。真的免费吗？还是得先去取钱？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "13:30",
+      "seedVotes": 22,
+      "body": {
+        "en": "it's free!! old.timer posted the notice, no cash needed. bring everyone!!",
+        "ko": "무료임!! old.timer가 공지 올렸음, 현금 필요 없음. 다 데려가!!",
+        "ja": "無料だよ！！old.timer がお知らせ貼ってた、現金いらない。全員連れてきな！！",
+        "zh": "免费的！！old.timer 贴了通知，不用带现金。全家都带上！！"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "deal.hunter",
+      "time": "13:40",
+      "seedVotes": 7,
+      "body": {
+        "en": "First 30 seats are FREE, then it's $5 a head. Hall rental ain't cheap lol. Get there EARLY or bring a twenty AND a ten",
+        "ko": "선착순 30석까지 공짜고 그다음부턴 1인 5달러임. 강당 대관료가 싸진 않잖음ㅋㅋ 일찍 가든지 30달러 챙기셈",
+        "ja": "先着30席はタダ、その後は1人5ドル。ホール代も安くないしねw 早めに行くか30ドル持ってきな",
+        "zh": "前30个座位免费，之后每人5美元。礼堂租金可不便宜哈哈。要么早点去，要么带30美元"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "old.timer",
+      "time": "13:15",
+      "seedVotes": 15,
+      "sourceId": "s2",
+      "body": {
+        "en": "Here's the notice. Free entry, so bring the whole family. No need for cash.",
+        "ko": "여기 공지 있어요. 무료 입장이니 가족 다 데려오세요. 현금은 필요 없어요.",
+        "ja": "お知らせはこちら。入場無料なので、ご家族みんなでどうぞ。現金はいりませんよ。",
+        "zh": "通知在这儿。免费入场，全家都来吧，不用带现金。"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "street.watch",
+      "time": "14:05",
+      "seedVotes": 10,
+      "body": {
+        "en": "walked by the school hall, they're setting out chairs. counted like 120. gonna be busy",
+        "ko": "학교 강당 지나가는데 의자 깔고 있음. 대충 120개 셈. 사람 많을 듯",
+        "ja": "学校の講堂の前通ったら椅子並べてた。ざっと120脚。混みそう",
+        "zh": "路过学校礼堂，正在摆椅子，数了下大概120把。人肯定多"
+      }
+    }
+  ],
+  "profiles": {
+    "old.timer": [
+      {
+        "id": "p1",
+        "time": "12:40",
+        "where": {
+          "en": "Thread: Thursday's open rehearsal",
+          "ko": "스레드: 목요일 공개 리허설",
+          "ja": "スレッド：木曜の公開リハーサル",
+          "zh": "帖子：周四公开排练"
+        },
+        "body": {
+          "en": "I'm playing the grumpy landlord. Typecasting, my wife says. First time on a stage since 1986, and I'd love a full house.",
+          "ko": "저는 심술궂은 집주인 역이에요. 아내 말로는 딱 제 모습이래요. 1986년 이후 처음 서는 무대라 객석이 꽉 찼으면 좋겠어요.",
+          "ja": "私は気難しい大家の役です。妻いわく、はまり役だそうで。1986年以来の舞台なので、満員だと嬉しいですね。",
+          "zh": "我演那个脾气古怪的房东，老伴说这是本色出演。1986年以后头一回登台，真希望座无虚席。"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p2",
+        "time": "13:35",
+        "sourceId": "s1",
+        "where": {
+          "en": "Thread: Cheap nights out",
+          "ko": "스레드: 싸게 노는 법",
+          "ja": "スレッド：安く遊べる夜",
+          "zh": "帖子：省钱夜生活"
+        },
+        "body": {
+          "en": "Open rehearsal Thursday = FREE theater! but READ THE FINE PRINT people, it's only free for the first 30. full notice here",
+          "ko": "목요일 공개 리허설 = 공짜 연극! 근데 작은 글씨 꼭 읽으셈, 30석까지만 무료임. 공지 전문 여기",
+          "ja": "木曜の公開リハ＝タダで観劇！でも小さい字ちゃんと読んで、無料は先着30席だけ。お知らせ全文ここ",
+          "zh": "周四公开排练 = 免费看戏！但一定要看小字，只有前30个座位免费。完整通知在这"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p3",
+        "time": "13:28",
+        "where": {
+          "en": "Thread: This week around town",
+          "ko": "스레드: 이번 주 동네 소식",
+          "ja": "スレッド：今週の街の話題",
+          "zh": "帖子：本周街坊动态"
+        },
+        "body": {
+          "en": "open rehearsal thursday and it's FREE!! saw the notice in a thread, go go go",
+          "ko": "목요일 공개 리허설 무료래!! 스레드에서 공지 봄, 다들 가자",
+          "ja": "木曜の公開リハ、無料だって！！スレでお知らせ見た、行こう行こう",
+          "zh": "周四公开排练免费！！在帖子里看到通知了，冲冲冲"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p4",
+        "time": "14:02",
+        "where": {
+          "en": "Thread: Afternoon walk check-in",
+          "ko": "스레드: 오후 산책 인증",
+          "ja": "スレッド：午後の散歩報告",
+          "zh": "帖子：下午散步打卡"
+        },
+        "body": {
+          "en": "school hall doors open, folding chairs going out row by row",
+          "ko": "학교 강당 문 열려 있음. 접이식 의자 한 줄씩 까는 중",
+          "ja": "学校の講堂のドア開いてる。パイプ椅子を一列ずつ並べてる",
+          "zh": "学校礼堂开着门，折叠椅一排排摆出来"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "12:50",
+        "where": {
+          "en": "Thread: Family night out?",
+          "ko": "스레드: 가족 외출 추천?",
+          "ja": "スレッド：家族で出かけるなら？",
+          "zh": "帖子：全家出门去哪儿？"
+        },
+        "body": {
+          "en": "is the open rehearsal free? how much cash do i bring for 6",
+          "ko": "공개 리허설 무료임? 6명이면 현금 얼마 챙겨야 됨?",
+          "ja": "公開リハって無料？6人だと現金いくら持ってけばいい？",
+          "zh": "公开排练免费吗？6个人要带多少现金？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "12:08",
+      "title": {
+        "en": "Open rehearsal: Maplewood Players",
+        "ko": "공개 리허설: 메이플우드 극단",
+        "ja": "公開リハーサル：メープルウッド劇団",
+        "zh": "公开排练：枫木剧社"
+      },
+      "body": {
+        "en": "OPEN REHEARSAL · Thursday 7 PM · School hall · FREE ENTRY* ... *Free for the first 30 seats. After that, $5 at the door to help cover the hall rental. Doors open 6:30. 12:08 reply by old.timer: “Thanks for keeping the first-30 limit in the footnote.”",
+        "ko": "공개 리허설 · 목요일 오후 7시 · 학교 강당 · 무료 입장* … *선착순 30석까지 무료입니다. 그 이후에는 강당 대관료 충당을 위해 입구에서 5달러를 받습니다. 입장은 6시 30분부터. 12:08 old.timer 답글: “첫 30석 제한을 각주에 남겨 주셔서 고맙습니다.”",
+        "ja": "公開リハーサル・木曜19時・学校の講堂・入場無料* … *先着30席まで無料です。それ以降はホール使用料のため、入口で5ドルいただきます。開場18時30分。 12時08分、old.timerの返信「先着30席という条件を注記に残してくれてありがとう」。",
+        "zh": "公开排练 · 周四晚7点 · 学校礼堂 · 免费入场* …… *前30个座位免费。之后入场需在门口付5美元，用于分担礼堂租金。6点半开门。 12:08，old.timer回复：“谢谢把仅限前30席的条件留在脚注里。”"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "screenshot",
+      "author": "old.timer",
+      "time": "13:10",
+      "title": {
+        "en": "Rehearsal notice (screenshot)",
+        "ko": "리허설 공지 (캡처)",
+        "ja": "リハーサルのお知らせ（スクショ）",
+        "zh": "排练通知（截图）"
+      },
+      "body": {
+        "en": "'OPEN REHEARSAL · Thursday 7 PM · School hall · FREE ENTRY*' The screenshot ends right below that line. The asterisk leads nowhere.",
+        "ko": "'공개 리허설 · 목요일 오후 7시 · 학교 강당 · 무료 입장*' 캡처는 이 줄 바로 아래에서 끝난다. 별표가 가리키는 내용은 보이지 않는다.",
+        "ja": "「公開リハーサル・木曜19時・学校の講堂・入場無料*」スクショはこの行のすぐ下で終わっている。アスタリスクの行き先は見えない。",
+        "zh": "“公开排练 · 周四晚7点 · 学校礼堂 · 免费入场*”截图在这一行下方戛然而止，星号对应的内容看不到。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c3",
+    "evidenceIds": [
+      "s1"
+    ],
+    "pattern": "cropped-screenshot"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s2",
+      "note": {
+        "en": "night.owl trusted old.timer's cropped screenshot posted at 13:10. Wrong, but they repeated what they saw: an honest mistake.",
+        "ko": "night.owl은 13:10에 올라온 old.timer의 잘린 캡처를 믿었어요. 틀렸지만 본 것을 옮겼을 뿐이니 정직한 실수예요.",
+        "ja": "night.owl は13:10に投稿された old.timer の切り取りスクショを信じただけ。間違いですが、見たものを伝えた正直なミスです。",
+        "zh": "night.owl 相信了 old.timer 在13:10发的裁剪截图。说错了，但只是转述看到的内容，属于无心之失。"
+      }
+    },
+    {
+      "commentId": "c2",
+      "reason": "true-minority",
+      "note": {
+        "en": "deal.hunter loves a loud headline, but this time every detail matched the full notice.",
+        "ko": "deal.hunter는 과장된 말투를 좋아하지만, 이번엔 모든 내용이 공지 전문과 맞았어요.",
+        "ja": "deal.hunter は大げさな言い方が好きですが、今回は内容がすべてお知らせの全文と一致していました。",
+        "zh": "deal.hunter 爱用夸张的语气，但这次每个细节都和完整通知一致。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The full notice says the first 30 seats are free and admission costs $5 after that. At 12:08 old.timer thanked the organizer for including that limit. Their later screenshot ends right after “FREE ENTRY*,” with the limit out of view, and they told everyone to leave their cash at home.",
+    "ko": "안내문 전체를 보면 첫 30석만 무료이고 이후에는 5달러입니다. old.timer는 12:08에 주최 측에 이 조건을 넣어 줘서 고맙다고 답했습니다. 나중에 올린 캡처는 ‘무료 입장*’에서 잘려 조건이 보이지 않았고, 댓글에선 현금을 가져올 필요 없다고 했어요.",
+    "ja": "案内の全文には先着30席が無料で、それ以降は5ドルとあります。old.timerは12時08分、条件を載せたことにお礼を言っています。その後に出した画像では「入場無料*」で切って条件を隠し、現金はいらないと伝えました。",
+    "zh": "完整告示写着前30席免费，之后每人5美元。old.timer在12:08还特意感谢主办方写上这项限制。此人随后发的截图在“免费入场*”一行就截断了，藏掉了限制，还告诉大家不用带现金。"
+  },
+  "timeline": [
+    "s1",
+    "p1",
+    "p5",
+    "s2",
+    "c3",
+    "c1",
+    "p2",
+    "c2",
+    "c4"
+  ],
+  "teaser": {
+    "en": "Fresh case at 00:00 UTC. Somebody in Maplewood is already typing something untrue.",
+    "ko": "00:00 UTC에 새 사건이 올라와요. 메이플우드의 누군가가 벌써 거짓을 쓰고 있어요.",
+    "ja": "00:00 UTCに新しい事件。メープルウッドの誰かが、もう嘘を打ち込んでいます。",
+    "zh": "00:00 UTC 新案上线。枫木镇已经有人在敲一段假话了。"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "id": "case-013",
+  "difficulty": "medium",
+  "question": {
+    "en": "Someone quoted the garden club but left out the part that mattered. Who, and what shows it?",
+    "ko": "원예 모임 글을 인용하면서 중요한 부분을 빼 버린 사람은 누구이고, 무엇이 그걸 보여 줄까요?",
+    "ja": "園芸クラブの投稿を引用しつつ、肝心な部分を省いたのは誰？それを示すものは何でしょう？",
+    "zh": "有人引用园艺社的帖子，却删掉了关键部分。是谁？什么能证明？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "08:30",
+    "title": {
+      "en": "Seed swap: do I really need to line up early?",
+      "ko": "씨앗 교환 행사 일찍 줄 서야 됨?",
+      "ja": "種の交換会、早くから並ぶ必要ある？",
+      "zh": "种子交换会，真得早早排队吗？"
+    },
+    "body": {
+      "en": "Just want a few tomato seeds. Is this one of those show-up-at-dawn things?",
+      "ko": "토마토 씨앗 몇 개만 받으면 되는데, 새벽부터 가야 하는 그런 거임?",
+      "ja": "トマトの種がちょっと欲しいだけ。夜明けから並ぶタイプのやつ？",
+      "zh": "就想要几颗番茄种子。是那种得天一亮就去排的活动吗？"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "old.timer",
+      "time": "08:50",
+      "seedVotes": 23,
+      "body": {
+        "en": "In all my years here the swap has never run short. Plenty to go round, every time. No need to rush.",
+        "ko": "제가 여기 산 세월 동안 씨앗 교환에서 씨앗이 모자란 적은 한 번도 없었어요. 늘 넉넉했죠. 서두를 필요 없어요.",
+        "ja": "ここに長く住んでますが、交換会で種が足りなくなったことは一度もありません。いつも十分ありましたよ。急がなくていいです。",
+        "zh": "我在这儿住了这么多年，交换会从没缺过种子，每次都够分。不用赶。"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "night.owl",
+      "time": "08:40",
+      "seedVotes": 17,
+      "body": {
+        "en": "garden club literally wrote 'we ran out of tomato seeds by 10:30 and had to turn people away.' be there by 8 or go home empty!!",
+        "ko": "원예 모임이 대놓고 '10시 30분에 토마토 씨앗이 동나 돌려보낸 분들이 있었습니다'라고 썼음. 8시까지 안 가면 빈손으로 돌아감!!",
+        "ja": "園芸クラブがはっきり「10時半にトマトの種がなくなり、お断りした方もいました」って書いてる。8時までに行かないと手ぶらで帰ることになるよ！！",
+        "zh": "园艺社原话：“10点半番茄种子就发完了，有人只能空手而归。”8点前不到就等着空手回家吧！！"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "deal.hunter",
+      "time": "09:10",
+      "seedVotes": 8,
+      "sourceId": "s2",
+      "body": {
+        "en": "if they run out by 10:30 I'm there at 7 AM. FIRST in line, bringing a thermos. this is going around everywhere btw",
+        "ko": "10시 반에 동난다니 난 7시에 감. 무조건 1등으로 줄 섬, 보온병 챙김. 이거 여기저기 돌고 있음",
+        "ja": "10時半でなくなるなら7時に行く。絶対一番乗り、水筒持参。ちなみにこれあちこちで回ってる",
+        "zh": "10点半就发完的话我7点就去，必须排第一，带上保温杯。顺便说这消息到处都在传"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "street.watch",
+      "time": "09:30",
+      "seedVotes": 12,
+      "body": {
+        "en": "walked past the garden shed. two big crates of seed packets stacked inside already. looks like plenty",
+        "ko": "텃밭 창고 지나옴. 씨앗 봉투 큰 상자 두 개 벌써 쌓여 있음. 넉넉해 보임",
+        "ja": "菜園の倉庫の前通った。種の袋が入った大きい箱が二つもう積んである。たっぷりありそう",
+        "zh": "路过菜园工具棚，里面已经堆了两大箱种子包，看着很充足"
+      }
+    }
+  ],
+  "profiles": {
+    "night.owl": [
+      {
+        "id": "p1",
+        "time": "08:35",
+        "where": {
+          "en": "Thread: Garden people, assemble",
+          "ko": "스레드: 텃밭러들 모여라",
+          "ja": "スレッド：家庭菜園民集合",
+          "zh": "帖子：种菜的朋友集合"
+        },
+        "body": {
+          "en": "PSA seed swap is happening!! tomato people, this is your moment",
+          "ko": "다들 참고!! 씨앗 교환 행사 열림!! 토마토 키우는 사람들 지금이 기회임",
+          "ja": "速報！種の交換会やるよ！！トマト派のみんな、今がチャンス",
+          "zh": "提醒！！种子交换会要办了！！种番茄的朋友们机会来了"
+        }
+      },
+      {
+        "id": "p2",
+        "time": "08:43",
+        "where": {
+          "en": "Thread: Things happening around town",
+          "ko": "스레드: 동네 소식 모음",
+          "ja": "スレッド：街のできごと",
+          "zh": "帖子：街坊动态"
+        },
+        "body": {
+          "en": "garden club says they ran out of tomato seeds by 10:30 and turned people away!! line up early!!",
+          "ko": "원예 모임이 10시 반에 토마토 씨앗 동나서 사람들 돌려보냈대!! 일찍 줄 서!!",
+          "ja": "園芸クラブによると10時半でトマトの種がなくなって、断られた人もいたって！！早く並んで！！",
+          "zh": "园艺社说10点半番茄种子就发完了，还有人被拒！！早点排队！！"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p3",
+        "time": "09:40",
+        "sourceId": "s1",
+        "where": {
+          "en": "Thread: Weekend gardening",
+          "ko": "스레드: 주말 텃밭 가꾸기",
+          "ja": "スレッド：週末の庭いじり",
+          "zh": "帖子：周末种菜"
+        },
+        "body": {
+          "en": "found the garden club's actual post, sharing it here so nobody has to guess",
+          "ko": "원예 모임 원래 공지 찾음. 다들 짐작 안 해도 되게 여기 공유함",
+          "ja": "園芸クラブの元の投稿見つけた。みんな推測しなくていいようにここに貼っとく",
+          "zh": "找到园艺社的原帖了，贴这儿，大家不用瞎猜了"
+        }
+      },
+      {
+        "id": "p4",
+        "time": "08:25",
+        "where": {
+          "en": "Thread: Weekend gardening",
+          "ko": "스레드: 주말 텃밭 가꾸기",
+          "ja": "スレッド：週末の庭いじり",
+          "zh": "帖子：周末种菜"
+        },
+        "body": {
+          "en": "anyone going to the seed swap? how early is too early",
+          "ko": "씨앗 교환 가는 사람? 몇 시가 너무 이른 거임?",
+          "ja": "種の交換会行く人いる？何時からだと早すぎ？",
+          "zh": "有人去种子交换会吗？几点去算太早？"
+        }
+      }
+    ],
+    "deal.hunter": [
+      {
+        "id": "p5",
+        "time": "09:05",
+        "where": {
+          "en": "Thread: This week's freebies",
+          "ko": "스레드: 이번 주 공짜 모음",
+          "ja": "スレッド：今週のタダもの",
+          "zh": "帖子：本周免费好物"
+        },
+        "body": {
+          "en": "FREE tomato seeds but they run out by 10:30!!! setting my alarm for 6. deal of the SEASON",
+          "ko": "토마토 씨앗 공짜인데 10시 반이면 동난대!!! 알람 6시로 맞춤. 이번 시즌 최고의 딜",
+          "ja": "トマトの種タダだけど10時半でなくなるって！！！アラーム6時にセット。今シーズン最強のお得",
+          "zh": "免费番茄种子，但10点半就发完！！！闹钟定6点，本季最划算"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p6",
+        "time": "08:45",
+        "where": {
+          "en": "Thread: Gardening tips from the old days",
+          "ko": "스레드: 옛날식 텃밭 요령",
+          "ja": "スレッド：昔ながらの家庭菜園のコツ",
+          "zh": "帖子：老派种菜心得"
+        },
+        "body": {
+          "en": "Save your own seeds, dry them on newspaper, label everything. The swap always had plenty when I went, but I haven't been in a few years.",
+          "ko": "씨앗은 직접 받아서 신문지에 말리고 전부 이름표를 붙이세요. 제가 다닐 땐 교환 행사에 늘 넉넉했는데, 몇 년째 못 가 봤네요.",
+          "ja": "種は自分で採って新聞紙で乾かし、全部ラベルを貼ること。私が行っていた頃は交換会にいつも十分ありましたが、ここ数年は行けていません。",
+          "zh": "种子自己留，铺在报纸上晾干，每样都贴标签。我以前去的时候交换会总是很充足，不过这几年没去了。"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p7",
+        "time": "09:28",
+        "where": {
+          "en": "Thread: Morning walk check-in",
+          "ko": "스레드: 아침 산책 인증",
+          "ja": "スレッド：朝の散歩報告",
+          "zh": "帖子：晨间散步打卡"
+        },
+        "body": {
+          "en": "garden shed door's open, volunteers unloading crates of seed packets. a LOT of them",
+          "ko": "텃밭 창고 문 열려 있음. 봉사자들이 씨앗 봉투 상자 내리는 중. 엄청 많음",
+          "ja": "菜園の倉庫のドア開いてる。ボランティアが種の袋の箱を降ろしてる。めっちゃ多い",
+          "zh": "菜园工具棚开着门，志愿者在卸一箱箱种子包，好多"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "08:36",
+      "title": {
+        "en": "Shared for the garden club: seed swap",
+        "ko": "원예 모임 공지 대신 올림: 씨앗 교환",
+        "ja": "園芸クラブより代理掲載：種の交換会",
+        "zh": "代园艺社发布：种子交换会"
+      },
+      "body": {
+        "en": "Seed swap, 10 AM to 1 PM at the community garden shed. Last year we ran out of tomato seeds by 10:30 and had to turn people away. This year we've doubled the stock, so there's no need to line up early. Empty-handed is fine too. 08:36 reply by night.owl: “twice the stock this year, got it!”",
+        "ko": "씨앗 교환 행사는 오전 10시~오후 1시 공동 텃밭 창고에서 열립니다. 작년에는 10시 30분에 토마토 씨앗이 동나 돌려보낸 분들이 있었습니다. 올해는 수량을 두 배로 늘렸으니 일찍 줄 서실 필요 없습니다. 빈손으로 오셔도 됩니다. 08:36 night.owl 답글: “올해는 수량 두 배라는 거 확인!”",
+        "ja": "種の交換会は10時〜13時、共同菜園の倉庫で行います。昨年は10時半にトマトの種がなくなり、お断りした方もいました。今年は数を倍にしたので、早く並ぶ必要はありません。手ぶらでも大丈夫です。 8時36分、night.owlの返信「今年は倍あるんだね、了解！」",
+        "zh": "种子交换会上午10点至下午1点在社区菜园工具棚举行。去年10点半番茄种子就发完了，有人只能空手而归。今年数量翻倍，不必提前排队。空手来也欢迎。 08:36，night.owl回复：“明白，今年备货翻倍！”"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "screenshot",
+      "author": "deal.hunter",
+      "time": "08:45",
+      "title": {
+        "en": "Screenshot: seed swap warning",
+        "ko": "캡처: 씨앗 교환 경고",
+        "ja": "スクショ：種の交換会の注意",
+        "zh": "截图：种子交换会提醒"
+      },
+      "body": {
+        "en": "Screenshot of a post by night.owl: 'garden club says they ran out of tomato seeds by 10:30 and turned people away!! line up early!!'",
+        "ko": "night.owl 글 캡처: '원예 모임이 10시 반에 토마토 씨앗 동나서 사람들 돌려보냈대!! 일찍 줄 서!!'",
+        "ja": "night.owl の投稿のスクショ：「園芸クラブによると10時半でトマトの種がなくなって、断られた人もいたって！！早く並んで！！」",
+        "zh": "night.owl 帖子截图：“园艺社说10点半番茄种子就发完了，还有人被拒！！早点排队！！”"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c2",
+    "evidenceIds": [
+      "s1"
+    ],
+    "pattern": "context-stripped"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "guess",
+      "note": {
+        "en": "old.timer said the swap never ran short, which is wrong: it did last year. But they spoke from memory and hadn't been in years. Mistaken, not lying.",
+        "ko": "old.timer는 한 번도 모자란 적이 없다고 했지만 작년엔 동났으니 틀렸어요. 그래도 기억에 기댄 말이고 몇 년째 가 보지도 않았어요. 착각이지 거짓말은 아니에요.",
+        "ja": "old.timer は一度も足りなくなったことはないと言いましたが、昨年はなくなったので間違いです。でも記憶で話しただけで、ここ数年は行っていません。勘違いであって嘘ではありません。",
+        "zh": "old.timer 说交换会从没缺过种子，这不对，去年就发完了。但只是凭记忆说的，这几年也没去过。是记错，不是说谎。"
+      }
+    },
+    {
+      "commentId": "c3",
+      "reason": "honest-mistake",
+      "consistentWith": "s2",
+      "note": {
+        "en": "deal.hunter believed night.owl's warning, which was going around as a screenshot. Wrong, but they repeated what they'd seen: an honest mistake.",
+        "ko": "deal.hunter는 캡처로 돌던 night.owl의 경고를 믿었어요. 틀렸지만 본 것을 옮겼을 뿐이니 정직한 실수예요.",
+        "ja": "deal.hunter はスクショで出回っていた night.owl の警告を信じただけ。間違いですが、見たものを伝えた正直なミスです。",
+        "zh": "deal.hunter 信了截图里流传的 night.owl 的提醒。说错了，但只是转述看到的内容，属于无心之失。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "At 08:36 night.owl replied to the club’s full announcement and confirmed that this year’s stock had doubled. At 08:40 they quoted last year’s shortage with “Last year” removed, then told people to line up early. The original announcement and their reply establish both the missing context and what they knew.",
+    "ko": "night.owl는 08:36 원예 모임의 원문에 답글을 달아 올해 수량이 두 배라는 점을 확인했습니다. 08:40에는 품절을 인용하면서 ‘작년에는’을 빼고 일찍 줄을 서라고 했어요. 원문과 답글을 같이 보면 빠진 문맥과 작성자가 이미 알고 있던 내용을 확인할 수 있습니다.",
+    "ja": "night.owlは8時36分、園芸クラブの元のお知らせに返信し、今年は在庫が倍だと確認しました。8時40分には品切れの一文から「昨年は」を外して引用し、早めに並ぶよう促しました。元のお知らせと返信に、省かれた文脈と本人が知っていた内容が残っています。",
+    "zh": "night.owl在08:36回复园艺社的完整通知，确认今年的库存翻倍。08:40，此人引述去年的缺货情况时删掉“去年”，还让大家提前排队。通知原文和回复同时交代了缺失的上下文，以及此人当时知道什么。"
+  },
+  "timeline": [
+    "p4",
+    "s1",
+    "c2",
+    "p2",
+    "s2",
+    "c1",
+    "c3",
+    "c4",
+    "p3"
+  ],
+  "teaser": {
+    "en": "Another Maplewood rumor lands at 00:00 UTC. Read the whole post before you share it.",
+    "ko": "00:00 UTC에 메이플우드의 새 소문이 올라와요. 퍼 나르기 전에 글 전체를 읽어 보세요.",
+    "ja": "00:00 UTCにメープルウッドの新しい噂が届きます。広める前に全文を読んでね。",
+    "zh": "00:00 UTC 枫木镇又有新传闻。转发之前，先把原文读完。"
+  }
+}

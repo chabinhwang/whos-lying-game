@@ -1,0 +1,38 @@
+{
+  "street.watch": {
+    "en": "Posts on-the-spot updates from around the neighborhood.",
+    "ko": "동네 곳곳의 현장 소식을 부지런히 올리는 주민.",
+    "ja": "近所のあちこちから現場の様子をこまめに投稿する住人。",
+    "zh": "经常发布街坊各处现场消息的热心居民。"
+  },
+  "night.owl": {
+    "en": "Shares news fast, sometimes faster than they check it.",
+    "ko": "소식을 빨리 퍼 나르는 사람. 가끔은 확인보다 빠르게.",
+    "ja": "ニュースをすぐ広める人。ときには確かめるより速く。",
+    "zh": "转发消息很快，有时快过核实。"
+  },
+  "deal.hunter": {
+    "en": "Always on the lookout for shop news and bargains. Likes a big headline.",
+    "ko": "가게 소식과 할인을 늘 찾아다니는 사람. 큰 제목을 좋아해요.",
+    "ja": "お店のニュースとお得情報をいつも探している人。大きな見出しが好き。",
+    "zh": "总在寻找店铺消息和优惠，喜欢夸张的标题。"
+  },
+  "old.timer": {
+    "en": "Has lived here for decades and remembers how things used to be.",
+    "ko": "수십 년째 이 동네에 살며 옛일을 잘 기억하는 주민.",
+    "ja": "何十年もここに住み、昔のことをよく覚えている住人。",
+    "zh": "在这里住了几十年，记得过去的老事。"
+  },
+  "just.asking": {
+    "en": "Asks the questions that start most threads.",
+    "ko": "대부분의 스레드를 시작하는 질문을 던지는 사람.",
+    "ja": "たいていのスレッドのきっかけになる質問をする人。",
+    "zh": "大多数帖子都是由他的提问开始的。"
+  },
+  "elm.neighbor": {
+    "en": "A friendly neighbor from Elm Street.",
+    "ko": "느릅나무 거리에 사는 다정한 이웃.",
+    "ja": "エルム通りに住む気さくなご近所さん。",
+    "zh": "住在榆树街的热心邻居。"
+  }
+}

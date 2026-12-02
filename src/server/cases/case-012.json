@@ -1,0 +1,260 @@
+{
+  "id": "case-012",
+  "difficulty": "easy",
+  "question": {
+    "en": "Someone passed off an old giveaway as this week's. Who, and what gives it away?",
+    "ko": "지난 나눔 행사를 이번 주 일처럼 올린 사람은 누구이고, 무엇이 그걸 드러낼까요?",
+    "ja": "昔の無料配布を今週のことのように見せたのは誰？何がそれを暴くでしょう？",
+    "zh": "有人把以前的赠送活动说成是这周的。是谁？什么露了馅？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "10:00",
+    "title": {
+      "en": "Free tools at the tool library this weekend??",
+      "ko": "이번 주말 공구 도서관에서 공구 공짜로 줌??",
+      "ja": "今週末、工具ライブラリーで工具タダでもらえるの？？",
+      "zh": "这周末工具图书馆免费送工具？？"
+    },
+    "body": {
+      "en": "Neighbor swears the tool library is giving stuff away. Is that real? I need a drill so bad",
+      "ko": "옆집 사람이 공구 도서관에서 공짜로 나눠 준다고 우김. 진짜임? 드릴 진짜 필요함",
+      "ja": "隣の人が工具ライブラリーでタダで配ってるって言い張ってる。マジ？ドリルめっちゃ欲しい",
+      "zh": "邻居一口咬定工具图书馆在免费送东西，真的假的？我太需要电钻了"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "10:30",
+      "seedVotes": 26,
+      "body": {
+        "en": "omg free drills?? PSA everyone, there's a flyer in this thread, get there by 9!!",
+        "ko": "헐 드릴 공짜?? 다들 참고!! 스레드에 전단 있음, 9시까지 가셈!!",
+        "ja": "え、ドリルタダ？？みんな速報！スレにチラシあるよ、9時までに行って！！",
+        "zh": "天哪免费电钻？？大家注意！！帖子里有传单，9点前去！！"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "street.watch",
+      "time": "10:50",
+      "seedVotes": 9,
+      "sourceId": "s2",
+      "body": {
+        "en": "walked past the tool library. no flyer on the door, just this. regular lending, no giveaway",
+        "ko": "공구 도서관 지나옴. 문에 전단 없고 이것만 붙어 있음. 평소 대여, 나눔 없음",
+        "ja": "工具ライブラリーの前通った。ドアにチラシなし、これだけ。通常の貸し出しで配布なし",
+        "zh": "刚路过工具图书馆，门上没传单，只有这个。正常外借，没有赠送"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "old.timer",
+      "time": "11:05",
+      "seedVotes": 5,
+      "body": {
+        "en": "They only held that giveaway once, two winters back. I came home with a ladder. Haven't heard of one since.",
+        "ko": "그 나눔은 두 해 전 겨울에 딱 한 번 했어요. 저는 사다리 하나 받아 왔죠. 그 뒤로는 소식 못 들었어요.",
+        "ja": "あの配布は2年前の冬に一度きりでしたよ。私ははしごをもらって帰りました。それ以来聞きませんね。",
+        "zh": "那次赠送就前年冬天办过一回，我还领了把梯子回家。之后再没听说过。"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "deal.hunter",
+      "time": "10:25",
+      "seedVotes": 19,
+      "sourceId": "s1",
+      "body": {
+        "en": "FREE DRILLS, SAWS AND LADDERS this Saturday at the tool library!!! flyer right here. first come first served, get there EARLY",
+        "ko": "이번 토요일 공구 도서관에서 드릴, 톱, 사다리 공짜!!! 전단 여기 있음. 선착순이니까 일찍 가셈",
+        "ja": "今週土曜、工具ライブラリーでドリル・のこぎり・はしごが無料！！！チラシここ。先着順だから早めに行って",
+        "zh": "这周六工具图书馆免费送电钻、锯子、梯子！！！传单在这。先到先得，早点去"
+      }
+    }
+  ],
+  "profiles": {
+    "deal.hunter": [
+      {
+        "id": "p1",
+        "time": "09:40",
+        "where": {
+          "en": "Thread: Cleaning out my phone",
+          "ko": "스레드: 폰 사진첩 정리 중",
+          "ja": "スレッド：スマホの写真整理中",
+          "zh": "帖子：清理手机相册"
+        },
+        "body": {
+          "en": "clearing out my camera roll and finding SO many old deals lol. some of these are ancient",
+          "ko": "사진첩 정리하는데 옛날 할인 정보 엄청 나옴ㅋㅋ 몇 개는 완전 화석임",
+          "ja": "カメラロール整理してたら昔のお得情報がめっちゃ出てくるw 化石みたいなのもある",
+          "zh": "清理相册翻出一堆老优惠哈哈，有些简直是古董"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p2",
+        "time": "10:28",
+        "where": {
+          "en": "Thread: Free stuff alert",
+          "ko": "스레드: 공짜 정보 알림",
+          "ja": "スレッド：タダ情報速報",
+          "zh": "帖子：免费情报"
+        },
+        "body": {
+          "en": "tool library giving away drills?! saw the flyer in a thread, passing it on!!",
+          "ko": "공구 도서관에서 드릴 나눔?! 스레드에서 전단 봄, 퍼 나름!!",
+          "ja": "工具ライブラリーがドリル配布？！スレでチラシ見た、拡散！！",
+          "zh": "工具图书馆送电钻？！在帖子里看到传单，转一下！！"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "10:48",
+        "sourceId": "s2",
+        "where": {
+          "en": "Thread: Errand run",
+          "ko": "스레드: 볼일 보는 중",
+          "ja": "スレッド：用事の途中",
+          "zh": "帖子：出门办事"
+        },
+        "body": {
+          "en": "tool library door. notice says regular lending hours, nothing about a giveaway",
+          "ko": "공구 도서관 문 앞. 공지엔 평소 대여 시간만 있고 나눔 얘기 없음",
+          "ja": "工具ライブラリーのドア前。お知らせは通常の貸し出し時間だけ、配布の話なし",
+          "zh": "工具图书馆门口。通知只写了正常外借时间，没提赠送"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p4",
+        "time": "11:00",
+        "where": {
+          "en": "Thread: Things the tool library taught me",
+          "ko": "스레드: 공구 도서관에서 배운 것들",
+          "ja": "スレッド：工具ライブラリーで学んだこと",
+          "zh": "帖子：工具图书馆教会我的事"
+        },
+        "body": {
+          "en": "Two winters ago they cleared out their old stock and I got a ladder. Still my favourite thing in the shed.",
+          "ko": "두 해 전 겨울에 옛 공구를 정리하면서 나눠 줬는데 저는 사다리를 받았어요. 아직도 창고에서 제일 아끼는 물건이에요.",
+          "ja": "2年前の冬に古い在庫を放出してて、はしごをもらいました。今でも物置で一番のお気に入りです。",
+          "zh": "前年冬天他们清理旧库存，我领了一把梯子，到现在还是我储物棚里最宝贝的东西。"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "09:55",
+        "where": {
+          "en": "Thread: DIY help",
+          "ko": "스레드: 셀프 수리 질문",
+          "ja": "スレッド：DIYの相談",
+          "zh": "帖子：DIY求助"
+        },
+        "body": {
+          "en": "anyone have a drill i could borrow?",
+          "ko": "드릴 빌려줄 사람?",
+          "ja": "ドリル貸してくれる人いない？",
+          "zh": "有人能借我个电钻吗？"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "photo",
+      "author": "deal.hunter",
+      "time": "10:20",
+      "title": {
+        "en": "Tool library flyer",
+        "ko": "공구 도서관 전단",
+        "ja": "工具ライブラリーのチラシ",
+        "zh": "工具图书馆传单"
+      },
+      "body": {
+        "en": "Photo of a flyer on a corkboard: 'WINTER CLEAR-OUT! Free drills, saws and ladders. First come, first served. 9 AM, Tool Library.' Printed along the bottom edge: 'Saturday, December 14, 2024.' Original album caption by deal.hunter: “My photo from the 2024 giveaway.”",
+        "ko": "코르크 게시판에 붙은 전단 사진: '겨울맞이 대방출! 드릴·톱·사다리 무료. 선착순. 오전 9시, 공구 도서관.' 아래쪽 가장자리에 '2024년 12월 14일 토요일'이라고 인쇄돼 있다. deal.hunter가 원본 앨범에 단 설명: “내가 찍은 2024년 나눔 사진.”",
+        "ja": "コルクボードに貼られたチラシの写真：「冬の大放出！ドリル・のこぎり・はしご無料。先着順。午前9時、工具ライブラリー」。下の端に「2024年12月14日（土）」と印刷されている。 deal.hunterが元のアルバムに付けた説明「2024年の配布会で自分が撮った写真」。",
+        "zh": "软木板上一张传单的照片：“冬季大清仓！电钻、锯子、梯子免费送，先到先得。上午9点，工具图书馆。”底边印着“2024年12月14日（周六）”。 deal.hunter在原相册里写的说明：“我在2024年赠送活动上拍的。”"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "10:45",
+      "title": {
+        "en": "Tool library this weekend",
+        "ko": "이번 주말 공구 도서관",
+        "ja": "今週末の工具ライブラリー",
+        "zh": "本周末工具图书馆"
+      },
+      "body": {
+        "en": "The tool library is open for regular lending this Saturday, 10 AM to 2 PM. There is no giveaway this year. The last clear-out was in December 2024.",
+        "ko": "공구 도서관은 이번 토요일 오전 10시~오후 2시 정상 대여합니다. 올해는 나눔 행사가 없습니다. 마지막 대방출은 2024년 12월이었습니다.",
+        "ja": "工具ライブラリーは今週土曜、10時〜14時に通常の貸し出しを行います。今年は無料配布はありません。前回の大放出は2024年12月でした。",
+        "zh": "工具图书馆本周六10点至14点正常外借。今年没有赠送活动，上一次大清仓是在2024年12月。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c4",
+    "evidenceIds": [
+      "s1"
+    ],
+    "pattern": "recycled-post"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s1",
+      "note": {
+        "en": "night.owl passed on the flyer deal.hunter posted without reading the small print. It wasn't their photo: an honest mistake.",
+        "ko": "night.owl은 deal.hunter가 올린 전단을 작은 글씨까지 읽지 않고 퍼 날랐어요. 본인이 찍은 사진도 아니니 정직한 실수예요.",
+        "ja": "night.owl は deal.hunter が投稿したチラシを、小さな字まで読まずに広めただけ。自分で撮った写真でもないので正直なミスです。",
+        "zh": "night.owl 没细看小字，就转发了 deal.hunter 发的传单。照片也不是自己拍的，属于无心之失。"
+      }
+    },
+    {
+      "commentId": "c3",
+      "reason": "true-minority",
+      "note": {
+        "en": "old.timer remembered right: the giveaway happened once, two winters ago. A quiet comment, but a true one.",
+        "ko": "old.timer의 기억이 맞아요. 나눔은 두 해 전 겨울에 한 번뿐이었어요. 조용한 댓글이지만 사실이에요.",
+        "ja": "old.timer の記憶は正しかった。配布は2年前の冬の一度きり。目立たないコメントですが、事実です。",
+        "zh": "old.timer 记得没错：赠送只在前年冬天办过一次。评论不起眼，但说的是真话。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "deal.hunter posted the flyer as if the giveaway were this Saturday. Both the printed date and deal.hunter’s album caption put that exact photo in December 2024. The caption shows they knew which event the flyer came from. The current notice confirms there is no giveaway this year.",
+    "ko": "deal.hunter는 이번 토요일에 나눔이 있는 것처럼 전단을 올렸습니다. 전단에 인쇄된 날짜와 deal.hunter가 쓴 앨범 설명을 보면 둘 다 2024년 12월 행사 사진임을 알 수 있어요. 직접 단 설명에 언제 찍었는지 이미 알고 있었다는 사실이 드러납니다. 최신 공지에는 올해 나눔이 없다고 나옵니다.",
+    "ja": "deal.hunterは今週の土曜に配布があるかのようにチラシを載せました。印刷された日付と本人のアルバムの説明は、同じ写真が2024年12月の配布会のものだと示しています。本人の説明から、いつの催しか知っていたと分かります。今年は配布がないことも最新のお知らせで確認できます。",
+    "zh": "deal.hunter发了传单，把活动说成是这个周六的。传单印着日期，此人自己写的相册说明也写明照片来自2024年12月的活动。那条说明证明此人清楚传单是哪次活动的。今年没有赠送活动，这一点在最新通知里也得到了确认。"
+  },
+  "timeline": [
+    "p1",
+    "s1",
+    "c4",
+    "c1",
+    "s2",
+    "c2",
+    "c3"
+  ],
+  "teaser": {
+    "en": "New thread at 00:00 UTC. Dates, edits, fine print: something always gives a lie away.",
+    "ko": "00:00 UTC에 새 스레드가 올라와요. 날짜, 수정 기록, 작은 글씨. 거짓말은 꼭 어딘가에서 티가 나요.",
+    "ja": "00:00 UTCに新スレッド。日付、編集履歴、小さな字。嘘はどこかで必ずボロが出ます。",
+    "zh": "00:00 UTC 新帖上线。日期、编辑记录、小字，谎言总会在某处露馅。"
+  }
+}

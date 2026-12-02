@@ -1,0 +1,239 @@
+{
+  "id": "case-002",
+  "difficulty": "easy",
+  "question": {
+    "en": "Who shared a cut-down photo to make the bakery look closed for good, and what proves it was cut?",
+    "ko": "빵집이 영영 문을 닫는 것처럼 사진을 잘라 올린 사람은 누구이고, 잘랐다는 근거는 무엇일까요?",
+    "ja": "パン屋が閉店するように見せるため写真を切り取って投稿したのは誰で、切り取った証拠は何でしょう？",
+    "zh": "谁裁剪了照片，让人以为面包店要永久关门？什么能证明照片被裁过？"
+  },
+  "post": {
+    "author": "just.asking",
+    "time": "09:10",
+    "title": {
+      "en": "Corner bakery closing for good?? Please say no",
+      "ko": "모퉁이 빵집 진짜 문 닫음??",
+      "ja": "角のパン屋、閉店ってマジ？",
+      "zh": "街角面包店要关门了？？"
+    },
+    "body": {
+      "en": "Heard the corner bakery is shutting down. Please tell me that's not true, their croissants are the only reason I get up in the morning",
+      "ko": "모퉁이 빵집 문 닫는다는 얘기 들었는데 아니라고 해 줘요… 거기 크루아상 때문에 아침에 일어나는데",
+      "ja": "角のパン屋が閉店するって聞いた。嘘だと言って…あそこのクロワッサンが朝の生きがいなのに",
+      "zh": "听说街角面包店要关了。求告诉我是假的，每天早上就靠他家可颂续命"
+    }
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "author": "night.owl",
+      "time": "09:45",
+      "seedVotes": 31,
+      "body": {
+        "en": "it's true, someone posted a pic of the sign. closing for good :( so sad",
+        "ko": "진짜래요. 누가 문에 붙은 안내문 사진 올렸음. 완전 폐업이래ㅠㅠ",
+        "ja": "マジらしい。誰かが貼り紙の写真上げてた。完全閉店だって…悲しい",
+        "zh": "是真的，有人发了门上告示的照片，彻底关门了，难过"
+      }
+    },
+    {
+      "id": "c2",
+      "author": "deal.hunter",
+      "time": "09:40",
+      "seedVotes": 22,
+      "sourceId": "s1",
+      "body": {
+        "en": "Took this at the door myself. 'Closing for good!' Grab your last croissant while you can, people",
+        "ko": "문 앞에서 직접 찍음. '영업 종료!' 마지막 크루아상 먹을 사람 빨리 가셈",
+        "ja": "自分でドアの前で撮った。「閉店します！」最後のクロワッサン食べたい人は今のうちに",
+        "zh": "我自己在门口拍的。“永久停业！”想吃最后一个可颂的赶紧去"
+      }
+    },
+    {
+      "id": "c3",
+      "author": "street.watch",
+      "time": "09:55",
+      "seedVotes": 9,
+      "body": {
+        "en": "lights were off when I walked past this morning fwiw",
+        "ko": "아침에 지나갈 때 불 꺼져 있긴 했음",
+        "ja": "朝通ったときは電気消えてたよ、一応",
+        "zh": "早上路过的时候灯是关着的，仅供参考"
+      }
+    },
+    {
+      "id": "c4",
+      "author": "old.timer",
+      "time": "10:05",
+      "seedVotes": 4,
+      "sourceId": "s2",
+      "body": {
+        "en": "Here's the bakery's full notice. Read the whole thing, folks. They're renovating and coming back.",
+        "ko": "빵집 공지 전문 올려요. 끝까지 읽어 보세요. 리모델링하고 다시 연대요.",
+        "ja": "パン屋のお知らせ全文貼っとく。最後まで読んで。改装して戻ってくるって。",
+        "zh": "面包店完整通知在这。大家看全了再说，人家是装修，之后还开。"
+      }
+    }
+  ],
+  "profiles": {
+    "deal.hunter": [
+      {
+        "id": "p1",
+        "time": "09:35",
+        "where": {
+          "en": "Thread: Morning walk check-in",
+          "ko": "스레드: 아침 산책 인증",
+          "ja": "スレッド：朝の散歩報告",
+          "zh": "帖子：晨间散步打卡"
+        },
+        "body": {
+          "en": "at the bakery door rn reading the whole sign. big news for this street ngl",
+          "ko": "지금 빵집 문 앞에서 안내문 전체 읽는 중. 이 동네 큰 소식이네",
+          "ja": "今パン屋の前で貼り紙を全部読んでるとこ。この通り的には大ニュース",
+          "zh": "正站在面包店门口把告示从头读到尾，这条街的大新闻啊"
+        }
+      }
+    ],
+    "night.owl": [
+      {
+        "id": "p2",
+        "time": "09:44",
+        "where": {
+          "en": "Thread: RIP corner bakery",
+          "ko": "스레드: 슬픈 소식…",
+          "ja": "スレッド：悲しいお知らせ",
+          "zh": "帖子：坏消息"
+        },
+        "body": {
+          "en": "saw a pic of the bakery sign saying closing for good. sharing so people can go say goodbye",
+          "ko": "빵집 안내문에 완전 폐업이라고 적힌 사진 봤어요. 작별 인사 하러 갈 사람들 보라고 공유함",
+          "ja": "パン屋の貼り紙に完全閉店って書いてある写真を見た。お別れ言いに行けるように共有",
+          "zh": "看到面包店告示的照片，说彻底关门了。转出来让大家去告个别"
+        }
+      }
+    ],
+    "street.watch": [
+      {
+        "id": "p3",
+        "time": "09:50",
+        "where": {
+          "en": "Thread: Morning walk check-in",
+          "ko": "스레드: 아침 산책 인증",
+          "ja": "スレッド：朝の散歩報告",
+          "zh": "帖子：晨间散步打卡"
+        },
+        "body": {
+          "en": "bakery's dark, sign on the door. didn't stop to read it",
+          "ko": "빵집 불 꺼져 있고 문에 뭐 붙어 있음. 안 멈추고 그냥 지나감",
+          "ja": "パン屋真っ暗で、ドアに貼り紙。立ち止まって読んではない",
+          "zh": "面包店黑着，门上贴了张纸，没停下来看"
+        }
+      }
+    ],
+    "old.timer": [
+      {
+        "id": "p4",
+        "time": "10:02",
+        "where": {
+          "en": "Thread: Your corner bakery memories",
+          "ko": "스레드: 모퉁이 빵집 추억 얘기해 봐요",
+          "ja": "スレッド：角のパン屋の思い出",
+          "zh": "帖子：街角面包店回忆贴"
+        },
+        "body": {
+          "en": "Been buying bread there for 30 years. They renovated back in 2009 too and came back better than ever.",
+          "ko": "30년째 거기서 빵 사요. 2009년에도 리모델링하고 더 좋아져서 돌아왔었죠.",
+          "ja": "30年あそこでパンを買ってる。2009年にも改装して、前より良くなって戻ってきたよ。",
+          "zh": "在那儿买了30年面包。2009年也装修过一次，回来后更好吃了。"
+        }
+      }
+    ],
+    "just.asking": [
+      {
+        "id": "p5",
+        "time": "09:05",
+        "where": {
+          "en": "Thread: Breakfast spots open today?",
+          "ko": "스레드: 오늘 아침 문 연 데 있음?",
+          "ja": "スレッド：今日朝ごはん食べられる店ある？",
+          "zh": "帖子：今天早上哪儿有早饭吃？"
+        },
+        "body": {
+          "en": "is the corner bakery open today? heard something weird",
+          "ko": "모퉁이 빵집 오늘 염? 뭔가 이상한 얘기 들었는데",
+          "ja": "角のパン屋って今日開いてる？なんか変な話聞いたんだけど",
+          "zh": "街角面包店今天开吗？听到点奇怪的说法"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "screenshot",
+      "author": "deal.hunter",
+      "time": "09:38",
+      "title": {
+        "en": "Bakery door sign",
+        "ko": "빵집 문 안내문",
+        "ja": "パン屋のドアの貼り紙",
+        "zh": "面包店门上的告示"
+      },
+      "body": {
+        "en": "“...CLOSING FOR GOOD!” The photo is cropped tight. The top line of the sign is cut off.",
+        "ko": "“...영업 종료!” 사진이 바짝 잘려 있어요. 안내문 맨 윗줄이 잘렸어요.",
+        "ja": "「…閉店します！」写真はぎりぎりで切り取られていて、貼り紙のいちばん上の行が切れています。",
+        "zh": "“……永久停业！”照片裁得很紧，告示最上面一行被裁掉了。"
+      }
+    },
+    {
+      "id": "s2",
+      "kind": "notice",
+      "author": "board.keeper",
+      "time": "08:00",
+      "title": {
+        "en": "Bakery's notice (shared on the board)",
+        "ko": "빵집 안내문 (게시판 공유)",
+        "ja": "パン屋のお知らせ（掲示板で共有）",
+        "zh": "面包店告示（公告栏转载）"
+      },
+      "body": {
+        "en": "WE ARE NOT CLOSING FOR GOOD! Closed for renovations from today. Back on March 3 with a bigger oven.",
+        "ko": "영업 종료가 아닙니다! 오늘부터 공사로 쉽니다. 3월 3일, 더 큰 오븐과 함께 돌아올게요.",
+        "ja": "閉店ではありません！本日から改装のため休業します。3月3日、もっと大きなオーブンと一緒に戻ってきます。",
+        "zh": "我们不是永久停业！今天起装修暂停营业，3月3日带着更大的烤箱回来。"
+      }
+    }
+  ],
+  "answer": {
+    "commentId": "c2",
+    "evidenceIds": ["s2"],
+    "pattern": "cropped-screenshot"
+  },
+  "decoys": [
+    {
+      "commentId": "c1",
+      "reason": "honest-mistake",
+      "consistentWith": "s1",
+      "note": {
+        "en": "night.owl trusted the cropped photo posted at 09:38. Wrong, but they repeated what they saw: an honest mistake.",
+        "ko": "night.owl은 09:38에 올라온 잘린 사진을 믿었어요. 틀렸지만 본 것을 옮겼을 뿐이니 정직한 실수예요.",
+        "ja": "night.owl は09:38に投稿された切り取り写真を信じただけ。間違いですが、見たものを伝えた正直なミスです。",
+        "zh": "night.owl 相信了09:38发出的裁剪照片。说错了，但只是转述看到的内容，属于无心之失。"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "deal.hunter's photo cuts off the top line of the sign. The full notice starts with 'WE ARE NOT CLOSING FOR GOOD!', so the crop removed the 'NOT'. They took the photo at the door themselves and even wrote that they read the whole sign, so the cut was on purpose.",
+    "ko": "deal.hunter의 사진은 안내문 맨 윗줄을 잘라 냈어요. 전체 안내문은 '영업 종료가 아닙니다!'로 시작하니, 잘라 내면서 '아닙니다'가 사라진 거죠. 문 앞에서 직접 찍었고 안내문 전체를 읽었다고까지 썼으니 일부러 자른 거예요.",
+    "ja": "deal.hunter の写真は貼り紙のいちばん上の行を切り落としています。全文は「閉店ではありません！」で始まるので、切り取りで「ではありません」が消えたのです。ドアの前で自分で撮り、貼り紙を全部読んだとまで書いているので、わざと切ったことになります。",
+    "zh": "deal.hunter 的照片裁掉了告示最上面一行。完整告示开头是“我们不是永久停业！”，裁剪去掉了“不是”。照片是他自己在门口拍的，他还写过自己把告示从头读到尾，所以是故意裁的。"
+  },
+  "timeline": ["s2", "p5", "p1", "s1", "c2", "p2", "c1", "c3", "c4"],
+  "teaser": {
+    "en": "When is the pond festival, Saturday or Sunday?",
+    "ko": "연못 축제는 토요일일까 일요일일까?",
+    "ja": "池のお祭りは土曜？それとも日曜？",
+    "zh": "池塘节到底是周六还是周日？"
+  }
+}
