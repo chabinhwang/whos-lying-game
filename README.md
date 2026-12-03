@@ -1,8 +1,10 @@
 # Who’s Lying?
 
-[한국어](./README.ko.md)
+[한국어](https://github.com/chabinhwang/whos-lying-game/blob/main/README.ko.md)
 
 Who’s Lying? is a daily detective game that runs inside a Reddit post. Read a fictional neighborhood thread, look for contradictions in profiles, sources, and edit histories, then decide which commenter knowingly lied. The game includes 14 cases in English, Korean, Japanese, and Chinese.
+
+We built it to help people practice spotting misinformation while reading Reddit. Each case lets players start with a gut reaction, then check original sources, timestamps, and edits before deciding what to believe. The reveal shows how the same evidence can distinguish an honest mistake from a deliberate lie.
 
 ## Play the judging demo
 
@@ -55,4 +57,4 @@ Post metadata and aggregate stats are stored by post. Logged-in player progress 
 
 ## Credits
 
-Built with the Reddit Devvit React starter, Devvit Web, React, TypeScript, Hono, Vite, and Tailwind CSS. The interface uses system fonts and in-code graphics. The fictional cases are part of the game. [Starter](https://github.com/reddit/devvit-template-react) · [Starter license](./LICENSE)
+Built with the Reddit Devvit React starter, Devvit Web, React, TypeScript, Hono, Vite, and Tailwind CSS. The interface uses system fonts and in-code graphics. The fictional cases are part of the game. [Starter](https://github.com/reddit/devvit-template-react) · [Starter license](https://github.com/chabinhwang/whos-lying-game/blob/main/LICENSE)
